@@ -166,7 +166,7 @@
 
 \section{教育经历}
 \begin{tabularx}{\linewidth}{@{}l X@{}}	
-2024 -- 2027（预计） & 中国科学院计算技术研究所，\textbf{计算机科学与技术}，博士在读（硕博连读） \\
+2024 -- 2027（预计） & 中国科学院计算技术研究所 \& zgclab ，\textbf{计算机科学与技术}，博士在读（硕博连读） \\
              & 导师：\textbf{孙凝晖院士} \\[4pt]
 
 2022 -- 2024 & 中国科学院计算技术研究所，\textbf{计算机科学与技术}，硕士研究生（后转博士） \\[4pt]
@@ -176,20 +176,36 @@
 \end{tabularx}
 
 \vspace{-20pt}
+
+\section{发表}
+\begin{itemize}[leftmargin=*, itemsep=3pt]
+    \item \textbf{Y. Junyi Yang}, “TurboMem: High-Performance Lock-Free Memory Pool with Transparent Huge Page Auto-Merging for DPDK” \textit{arXiv preprint arXiv:2603.18690}, 2026. \href{https://arxiv.org/abs/2603.18690}{Link}
+    \item Liu, K.; Zheng, Y.; \textbf{Yang, J.}; Bao, H.; Zeng, H. 
+    ``Chinese Traffic Police Gesture Recognition Based on Graph Convolutional Network in Natural Scene,'' 
+    \textit{Applied Sciences}, 11(24):11951, 2021. 
+    \href{https://doi.org/10.3390/app112411951}{Link}
+\end{itemize}
 %Experience
 \section{工作经验}
 
+\begin{joblong}{卡方科技 - 上海 - 量化实习生}{\textit{01.2026 - 04.2026}}
+    \item 自主设计开发了TurboMem，一个无锁的C++ DPDK内存池，具有自动THP合并和强制NUMA局部性；已作为arXiv预印本发布，\url{https://arxiv.org/abs/2603.18690}（VTune评估正在进行中）。
+    \item 构建优化利用内核旁路Kernel Bypass技术的高性能、低延迟网络通信框架，包括ef\_vi/Solarflare网卡和基于DPDK的包处理，实现亚微秒级的I/O延迟。
+    \item 开发内网的基于LLM的大模型部署的VSCode扩展，提高内部开发者的生产力。
+    \item （构建中）基于KVStore场景下进行Cache缓存隔离，优化多任务租户场景下的缓存干扰，实现动态的Cache LLC管理。
+    \item  C++实现FPGA接收回调行情
+    
+\end{joblong}
 
-
-\begin{joblong}{灵均私募投资 — IT部 — 北京 — 量化研发工程师}{\textit{02.2024 - 06.2024}}
-    \item \textbf{负责公司量化基础设施运维与高频行情系统研发，兼顾因子研究与策略实现。}
+\begin{joblong}{灵均私募投资 — IT部 — 北京 — 量化IT工程师}{\textit{02.2024 - 06.2024}}
+    \item \textbf{负责公司量化基础设施运维，兼顾因子研究。}
     \begin{itemize}
         % —— 系统与集群运维 —— %
-        \item 使用\textbf{Ansible 与 Airflow}进行量化任务编排与服务器集群维护；梳理部署文档并完成测试。
-        \item 部署 \textbf{Kubernetes 高可用集群}（3 Master + 10 Node），配置 Keepalived 进行负载均衡，并搭建日志、Prometheus 监控与持久化存储组件。
+        \item 使用\textbf{Ansible}进行量化任务编排与服务器集群维护；梳理部署文档并完成测试。
         \item 编写 \textbf{Shell 与 Python 自动化脚本}，实现服务器巡检、用户行为数据清洗及 Dataset 汇总，提升集群维护效率。
-        \item 设计了Kafka + Redis流式架构用于市场分配和缓存，实现毫秒级延迟（∼1–3ms），支持多策略并发回放和订阅。
-        \item 基于上述实时市场系统，实现了A股盘口击穿策略（打板），构建了队列深度预测和订单优先级逻辑，显著提升了涨停订单的排名，提高了实际交易概率。
+        \item 在云环境内部编译大量软件包，防止可能的软件攻击包括strace、ptrace、llvm等工具。
+        \item 撰写因子文档fnode，熟悉Vim下的开发，Git的项目管理。
+        \item 学习部署Kubernetes容器运行时集群。
         
     \end{itemize}
 \end{joblong}
@@ -230,7 +246,18 @@
 \section{项目经验}
 
 \begin{tabularx}{\linewidth}{ @{}l r@{} }
-\Large  \textbf{· Rust CUDA (开源项目)} & \hfill \href{https://github.com/Jerryy959/Rust-CUDA}{GitHub 链接} \quad \textit{2025.03 -- 至今} \\[3.75pt]
+\Large  \textbf{· HAOC OS Kernel} & \hfill \href{https://gitee.com/amjac/openeuler-kernel/tree/haoc-step}{GitHub 链接} \quad \textit{2024.09 -- 2025-7} \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{\textbf{项目简介：}HAOC OS基于Linux Kernel v6.6通过利用不同架构下的硬件特性来将驱动代码进行隔离，保护特定代码片段的安全性。}  \\
+\end{tabularx}
+
+\textbf{我完成的工作：}
+\begin{itemize}[label={–}, leftmargin=*, itemsep=0pt, topsep=0pt]
+    \item 参与HAOC在ARM、X86上的功能测试；
+    \item 移植内核页表保护功能（CONFIG\_PTP）到RISCV上。
+\end{itemize}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\Large  \textbf{· Rust CUDA (开源社区)} & \hfill \href{https://github.com/Jerryy959/Rust-CUDA}{GitHub 链接} \quad \textit{2025.03 -- 至今} \\[3.75pt]
 \multicolumn{2}{@{}X@{}}{\textbf{项目简介：}Rust CUDA 是一个重启后的开源项目，旨在让 Rust 能直接编写并运行 NVIDIA GPU 的 CUDA kernel。项目于 2025 年 3 月发布重大更新，包括更新 Rust 工具链、支持 CUDA 12.x、修复CI等。}  \\
 \end{tabularx}
 
@@ -238,7 +265,6 @@
 \begin{itemize}[label={–}, leftmargin=*, itemsep=0pt, topsep=0pt]
     \item 参与社区部署流程与实验环境构建，从零起步使项目在容器/宿主机环境中成功运行；
     \item 优化包与版本管理流程：明确Rust nightly与CUDA Toolkit版本、协调依赖兼容性；
-    \item 搭建并优化 CI／构建流程（涵盖 Windows/Linux、GPU 驱动更新兼容），提升项目可交付性；
     \item 获得 Rust-CUDA 官方博客致谢提名（“New contributor \textbf{@Jerryy959}”），贡献被社区正式认可，博客链接：\href{https://rust-gpu.github.io/blog/2025/03/18/rust-cuda-update/}{rust-cuda-update}； 
 \end{itemize}
 
@@ -255,7 +281,7 @@
     \item 负责 Hvisor 的早期 Boot 阶段开发，包括 \textbf{Rust} 与 AArch64 汇编的启动流程设计、内存布局初始化、异常向量表构建等底层功能实现；
     \item 将 Hvisor 成功移植至实际硬件平台，完成在 \textbf{ARM Cortex-A} 系列开发板与 \textbf{FPGA ZCU102 SoC}（含自研硬件资源映射）的适配与启动验证；
     \item 协助完善硬件抽象层（HAL）与设备树配置，使 Hypervisor 能在无\textbf{操作系统}的裸机QEMU环境下完成最小化引导与分区初始化。
-    \item \textbf{个人B站展示FPGA DEMO}: \href{https://www.bilibili.com/video/BV1rfimYvEfd/}{FPGA启动RocketChip芯片}
+    \item \textbf{个人展示FPGA DEMO}: \href{https://www.bilibili.com/video/BV1rfimYvEfd/}{FPGA启动RocketChip芯片}
 \end{itemize}
 
 \vspace{10pt}
@@ -268,10 +294,9 @@
 \textbf{我完成的工作：}
 
 \begin{itemize}[label={–}, leftmargin=*, itemsep=0pt, topsep=0pt]
-    \item 设计 CrossTEE 的整体架构，包括 \textbf{跨 CPU/GPU 的 TEE 抽象层、设备隔离模型、密钥管理与安全通道建立流程}；
-    \item 搭建实验性原型平台，使用 \textbf{AMD SEV / ARM TrustZone / NVIDIA GPU} 等环境完成最小可信执行链路验证；
+    \item 设计 CrossTEE 的整体架构，主要包括 \textbf{跨 CPU/GPU 的 TEE 抽象层}；
+    \item 搭建实验性原型平台，使用 \textbf{AMD SEV / ARM TrustZone} 等环境完成最小可信执行链路验证；
     \item 设计 \textbf{跨域安全数据迁移机制}，支持敏感数据在 CPU 与 GPU TEE 间加密传输与完整性验证；
-    \item 构建统一 API 层原型，支持用户在不感知底层硬件差异的前提下调用安全计算服务；
     \item 项目目前处于 \textbf{experimental validation} 阶段，正在进行实验、撰写技术报告与论文草稿。
 \end{itemize}
 
@@ -297,29 +322,29 @@
 %----------------------------------------------------------------------------------------
 \section{技能}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
+Agent & \normalsize{使用Copilot, Manus, Claude Code, Cursor, AI Agent进行辅助编程的能力} \\
 黑客松Hackthon & \normalsize{快速搭建MVP原型系统供测试的能力} \\
-主要编程语言 & \normalsize{Rust, C++, TypeScript, Python, MQL5} \\
+主要编程语言 & \normalsize{Rust, C++, TypeScript, Python} \\
 硬件/嵌入式开发 & \normalsize{ARM Cortex-A, FPGA (ZCU102), 汇编语言(AArch64), 硬件抽象层(HAL)设计} \\
-Web3 / 区块链 & \normalsize{Solidity, Move (Starknet / Injective), Ethereum, Aptos, Web3.js, 区块链智能合约开发与支付系统集成} \\
-工具链与框架 & \normalsize{MetaTrader 5 (MT5), Docker, Git/GitHub, Azure, CI/CD, QEMU, Rust-CUDA} \\
-算法与数据处理 & \normalsize{量化交易算法, RSI/ATR/Volume Profile/VWAP分析, 数据清洗与特征工程, Pandas, NumPy} \\
+工具链与框架 & \normalsize{Docker, Git/GitHub, Azure, CI/CD, QEMU, Rust-CUDA} \\
+算法与数据处理 & \normalsize{量化交易算法, 数据清洗与特征工程, Pytorch, Pandas, NumPy} \\
 \end{tabularx}
 
 
 \section{荣誉}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
 竞赛 & \normalsize{全国大学生数学竞赛-北京市一等奖} \\
-荣誉 & \normalsize{北京市优秀毕业生、北京市优秀毕业设计、硕士期间三好学生、三好学生干部} \\
+荣誉 & \normalsize{北京市优秀毕业生、北京市优秀毕业设计、硕士期间三好学生、三好学生干部}、微软创新营认证 \\
 奖学金 & \normalsize{本科校特等奖学金} \\
 任职 & \normalsize{计算所职业发展协会外联部部长 - 2024学期}
 \end{tabularx}
 
-\section{创业项目}
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-黑客松 & \normalsize{AptosPay（2025 Aptos Base on \textbf{KunShan}）, DeSci(2025 TinTinLand Base on \textbf{HongKong})} \\
-IOS APP & \normalsize{RepaymentDairy（非大陆用户可用）} \\
-个人 & \normalsize{HIYA - 一个职业招聘与需求对接平台}
-\end{tabularx}
+% \section{创业项目}
+% \begin{tabularx}{\linewidth}{@{}l X@{}}
+% 黑客松 & \normalsize{AptosPay（2025 Aptos Base on \textbf{KunShan}）, DeSci(2025 TinTinLand Base on \textbf{HongKong})} \\
+% IOS APP & \normalsize{RepaymentDairy（非大陆用户可用）}
+
+% \end{tabularx}
 
 \vfill
 \center{\footnotesize 最后更新时间: \today}
