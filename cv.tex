@@ -139,34 +139,35 @@
 
 \begin{tabularx}{\linewidth}{@{} C @{}}
 \Huge{杨竣轶} \\[5pt]
-\large{AI Agent / AIGC 平台工程方向} \\[5pt]
+\large{AI Infra / Agent 系统优化方向} \\[5pt]
 \href{https://github.com/Jerryy959}{\raisebox{-0.05\height}\faGithub\ Jerryy959} \ $|$ \
 \href{mailto:jerryy959@outlook.com}{\raisebox{-0.05\height}\faEnvelope\ jerryy959@outlook.com} \ $|$
 \href{tel:+8613883409060}{\raisebox{-0.05\height}\faMobile\ +86 138 8340 9060}
 \end{tabularx}
 
 \section{个人概述}
-具备 \textbf{AI Agent、全栈平台与 GPU 系统工程}的复合背景
+聚焦 \textbf{AI Infra 与系统性能优化}，具备无锁内存池、NUMA/Cache 优化、CUDA 工具链和 Agent 工作流开发经验；关注利用 profiling 反馈构建“规划--执行--验证--迭代”的系统自动寻优闭环。
 
 \section{核心能力}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-AI 应用工程 & LLM Agent 编排、Prompt Engineering、结构化输出、多步推理、上下文管理 \\
-全栈开发 & Python、C++、Rust、TypeScript；React、VSCode Extension；Linux 服务与工程化开发 \\
-AI / GPU 基础设施 & PyTorch、Transformer、CUDA、Rust-CUDA、Docker、Kubernetes、Azure、CI/CD \\
-平台与系统 & Kafka、Redis、Ansible、Prometheus、Ceph；高并发数据链路与性能分析 \\
+系统性能优化 & 无锁数据结构、NUMA、THP、LLC、DPDK、Kernel Bypass、VTune、低延迟网络 \\
+Agent 与自动化 & Agent Workflow、任务编排、上下文构建、工具调用、代码生成、VSCode Extension、Copilot API、PromptFlow \\
+异构计算与体系结构 & CUDA、Rust-CUDA、CPU/GPU 系统、AArch64、RISC-V、FPGA、QEMU \\
+编程与工程工具 & C++、Rust、Python、TypeScript、Shell；Docker、Kubernetes、Ansible、Azure、CI/CD \\
 \end{tabularx}
 
 \section{工作经验}
 \begin{joblong}{卡方科技 - 量化实习生 / AI 工具研发 - 上海}{\textit{01.2026 - 04.2026}}
-    \item 开发基于 \textbf{LLM Agent} 的内网 VSCode 扩展，支持隔离网络环境中的离线大模型部署与调用，提升内部研发效率。
-    \item 独立设计 \textbf{TurboMem} 无锁 C++ DPDK 内存池，支持透明大页自动合并与 NUMA 局部性约束；成果发表于 \href{https://arxiv.org/abs/2603.18690}{arXiv:2603.18690}。
-    \item 基于 DPDK 与 ef\_vi / Solarflare 构建内核旁路通信链路，实现亚微秒级 I/O；通过 CPU 绑核、缓存行对齐等方式降低并发系统延迟。
+    \item 独立设计 \textbf{TurboMem}：面向 DPDK workload 的无锁 C++ 内存池，通过透明大页自动合并与 NUMA 局部性约束优化数据面内存访问；成果发表于 \href{https://arxiv.org/abs/2603.18690}{arXiv:2603.18690}。
+    \item 构建性能评测与分析流程，使用 VTune 持续评估 Cache/TLB Miss、锁竞争及远端内存访问；基于 DPDK 与 ef\_vi / Solarflare 构建亚微秒级内核旁路通信链路。
+    \item 面向多租户 KVStore workload 的 LLC 干扰问题，探索基于运行时 profiling 指标的 Cache 隔离与动态资源分配策略（进行中）。
+    \item 开发基于 \textbf{LLM Agent} 的内网 VSCode 扩展，支持隔离网络环境中的离线大模型部署、上下文获取与工具调用。
 \end{joblong}
 
 \begin{joblong}{微软亚太研发集团 - Azure AI Platform - 软件工程师 - 上海}{\textit{07.2024 - 10.2024}}
     \item 从 0 构建 \textbf{VSCode AI Agent}，调用 Azure Copilot API 自动完成 .NET 到 Python SDK 测试代码迁移。
-    \item 负责 Prompt 设计、结构化 LLM 输出、上下文代码选择与多步任务编排，并将能力封装为可交互的 IDE 工具。
-    \item 完成代码片段选择、翻译结果回填等端到端交互，交付内部演示版本并验证 SDK 迁移与测试场景。
+    \item 将任务组织为代码选择、上下文构建、Prompt 生成、代码转换与结果回填等步骤，并结合 Azure SDK 约束生成目标代码。
+    \item 完成代码片段选择、生成结果回填等端到端交互，交付内部演示版本并验证 SDK 迁移场景。
 \end{joblong}
 
 \begin{joblong}{灵均私募投资 - 量化研发工程师 - 北京}{\textit{02.2024 - 06.2024}}
@@ -175,14 +176,14 @@ AI / GPU 基础设施 & PyTorch、Transformer、CUDA、Rust-CUDA、Docker、Kube
 \end{joblong}
 
 \begin{joblong}{微软亚洲工程院 - PromptFlow - 前端开发工程师 - 北京}{\textit{09.2023 - 12.2023}}
-    \item 参与 \textbf{React / TypeScript 多 Agent 工作流平台}开发，分析前后端数据流、修复交互缺陷并实现可复用组件。
-    \item 积累节点式 AI 工作流产品经验，可迁移至 Script-to-Video 中模型编排、任务状态展示与人工干预界面。
+    \item 参与 \textbf{React / TypeScript 多 Agent 工作流编排平台}开发，理解节点式任务编排、上下文传递与 Agent 协作流程。
+    \item 使用 React 调试工具分析工作流中的数据传输与状态变化，定位并修复缺陷，完成部分可复用组件。
 \end{joblong}
 
 \section{重点项目与开源影响力}
 \begin{joblong}{Rust-CUDA 开源项目 - Contributor}{\textit{03.2025 - 至今}}
-    \item 参与 Rust 直接编写 NVIDIA CUDA Kernel 的工具链升级，完成 CUDA 12.x、Rust nightly 依赖兼容与容器/宿主机环境验证。
-    \item 优化 Windows / Linux CI 构建流程及 GPU 驱动兼容性，贡献获官方博客 \href{https://rust-gpu.github.io/blog/2025/03/18/rust-cuda-update/}{点名致谢}。
+    \item 参与 Rust 直接编写 NVIDIA CUDA Kernel 的工具链升级，完成 CUDA 12.x、Rust nightly 依赖兼容与容器/宿主机环境验证，为后续 Kernel 实验与性能调优建立可复现环境。
+    \item 参与部署流程与 CI 修复，贡献获官方博客 \href{https://rust-gpu.github.io/blog/2025/03/18/rust-cuda-update/}{点名致谢}。
 \end{joblong}
 
 \begin{joblong}{Hvisor Type-1 Hypervisor - 开源贡献者}{\textit{06.2023 - 01.2024}}
@@ -190,10 +191,9 @@ AI / GPU 基础设施 & PyTorch、Transformer、CUDA、Rust-CUDA、Docker、Kube
     \item 将系统移植至 ARM Cortex-A 与 FPGA ZCU102 平台，完成设备树、硬件资源映射及启动验证。
 \end{joblong}
 
-\begin{joblong}{Chrome State MCP - Agent 浏览器自动化与工作流平台}{\textit{07.2026 - 至今}}
-    \item 从 0 设计并实现 \textbf{TypeScript + Chrome MV3 Extension + MCP} 平台，复用用户现有浏览器会话与登录状态，为 Agent 提供页面理解、语义元素定位及交互能力。
-    \item 设计 ``多 MCP Client - Unix Socket - 单例 Bridge Daemon - Chrome 扩展'' 架构，支持多个 Agent 并发共享浏览器连接，解决端口竞争、断线重连与任务生命周期隔离问题。
-    \item 将 Agent 调试跑通的流程固化为\textbf{确定性工作流 Runner}，实现状态断言、dry-run、进度持久化、断点恢复及防重复提交；真实业务流程执行效率提升 \textbf{2 倍以上}。
+\begin{joblong}{CrossTEE - CPU/GPU 异构可信执行研究}{\textit{2024 - 至今}}
+    \item 面向 CPU、GPU 与异构加速器设计统一 TEE 抽象层，搭建 AMD SEV / ARM TrustZone 实验原型，验证最小可信执行链路。
+    \item 设计跨 CPU/GPU 域的安全数据迁移机制，探索异构运行时、资源管理与执行验证问题；目前处于实验验证阶段。
 \end{joblong}
 
 \section{代表性论文 \normalsize{\href{https://scholar.google.com/citations?hl=en\&user=hT2QKdMAAAAJ}{Google Scholar}}}
@@ -204,7 +204,8 @@ AI / GPU 基础设施 & PyTorch、Transformer、CUDA、Rust-CUDA、Docker、Kube
 
 \section{教育经历}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-2022 -- 2027（预计） & 中国科学院计算技术研究所，\textbf{计算机科学与技术，硕士} \\[3pt]
+2024 -- 2027（预计） & 中国科学院计算技术研究所 \& zgclab，\textbf{计算机科学与技术，博士在读（硕博连读）}；导师：孙凝晖院士 \\[3pt]
+2022 -- 2024 & 中国科学院计算技术研究所，\textbf{计算机科学与技术，硕士研究生（后转博士）} \\[3pt]
 2018 -- 2022 & 中国矿业大学（北京），\textbf{信息与计算科学，本科}；计算机科学与技术（辅修） \\
 & GPA：3.7/4.0，专业排名：2/110；北京市优秀毕业生、北京市优秀毕业设计 \\
 荣誉 & 全国大学生数学竞赛北京市一等奖；本科校特等奖学金；硕士期间三好学生、三好学生干部 \\
