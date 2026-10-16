@@ -1,0 +1,75 @@
+\documentclass[UTF8,a4paper,10pt]{ctexart}
+\usepackage{resume_style}
+\begin{document}
+
+\cvname{杨竣轶}
+\cvtagline{量化开发｜低延迟交易系统｜AI 工程}
+\cvcontact{\href{mailto:jerryy959@outlook.com}{jerryy959@outlook.com} \quad|\quad
+  +86 138 8340 9060 \quad|\quad
+  \href{https://github.com/Jerryy959}{github.com/Jerryy959} \quad|\quad
+  \href{https://www.linkedin.com/in/jerryy959/}{LinkedIn}}
+
+\section{教育经历}
+\cventry{中国科学院计算技术研究所｜计算机科学与技术博士在读}{2022--至今}
+2024 年转入博士阶段（硕博连读）；导师：孙凝晖院士。
+\cventry{中国矿业大学（北京）｜信息与计算科学本科}{2018--2022}
+辅修计算机科学与技术；GPA 3.7/4.0，专业排名 2/110。
+
+\section{工作经历}
+\cventry{卡方科技｜量化实习生，上海}{2026.01--2026.04}
+\begin{itemize}
+  \item 设计并实现 \textbf{TurboMem}：面向 DPDK 的无锁 C++ 内存池，研究透明大页自动合并与 NUMA 局部性；技术成果形成 \href{https://arxiv.org/abs/2603.18690}{arXiv 论文}。
+  \item 参与 DPDK、ef\_vi/Solarflare 内核旁路数据链路开发，使用 CPU 绑核和缓存行对齐优化多线程通信。
+  \item 开发离线大模型 Agent 与 VS Code 扩展，支持隔离网络环境中的内部研发工作流。
+\end{itemize}
+
+\cventry{灵均投资｜量化研发工程师，北京}{2024.02--2024.06}
+\begin{itemize}
+  \item 使用 C++ 接入 FPGA 行情源，处理 A 股逐笔委托和逐笔成交 Level-2 数据；设计 Kafka/Redis 分发与回放链路，支持多策略订阅。
+  \item 部署 Kubernetes 高可用集群（3 个控制平面节点、10 个工作节点），配置 Keepalived、存储、日志和监控；用 Ansible、Shell、Python 自动化运维。
+  \item 整理研究所需的实时与历史行情数据，参与因子和策略功能实现。
+\end{itemize}
+
+\cventry{微软亚太研发集团｜Azure AI Platform，上海}{2024.07--2024.10}
+\begin{itemize}
+  \item 基于 Azure Copilot API 开发 VS Code Agent，将 .NET Azure SDK 测试代码翻译为 Python；实现代码片段选择、Prompt、结构化输出及编辑器交互。
+\end{itemize}
+
+\cventry{微软｜PromptFlow，北京}{2023.09--2023.12}
+\begin{itemize}
+  \item 参与 React/TypeScript 多 Agent 工作流平台开发，排查数据流缺陷并实现前端组件。
+\end{itemize}
+
+\section{代表项目}
+\cventry{Polymarket BTC 五分钟预测市场做市系统}{2025--2026}
+\begin{itemize}
+  \item 使用 C++ 构建实时订单簿与双边挂单基础设施，研究订单流失衡（OFI）、BTC 现货信号及成交执行风险。
+\end{itemize}
+
+\cventry{VCCFly｜创始人、全栈开发}{2026}
+\begin{itemize}
+  \item 主导使用 Codex 开发并上线\href{https://vccfly.com}{Web3 数字服务平台}，贯通库存、下单、支付、交付与客服流程。
+  \item 基于 Next.js/Prisma 实现 Agent Commerce API，提供 OpenAPI、MCP、x402 接口，以及签名报价、采购策略、幂等订单和可审计回执。
+\end{itemize}
+
+\cventry{BTCUSDT 本地研究与回测平台｜hft2}{独立项目}
+\begin{itemize}
+  \item 构建 Python 因子插件、按时间切分的 IC/ICIR 诊断、分钟线回测及含费用假设的成交回放，并开发研究界面。
+\end{itemize}
+
+\cventry{Chrome State MCP｜Agent 浏览器与工作流平台}{2026--至今}
+\begin{itemize}
+  \item 设计 TypeScript、Chrome MV3、MCP 桥接架构，复用现有浏览器会话；实现支持多个 Agent Client 的单例守护进程与可恢复工作流执行器。
+\end{itemize}
+
+\cventry{Hvisor 与 Rust-CUDA｜开源贡献}{2023--至今}
+\begin{itemize}
+  \item 参与 \href{https://github.com/syswonder/hvisor}{Hvisor} 的 Rust/AArch64 启动链路及 ARM Cortex-A、FPGA ZCU102 硬件适配。
+  \item 参与 Rust-CUDA 工具链、CUDA 12.x 兼容性与 CI 工作，获\href{https://rust-gpu.github.io/blog/2025/03/18/rust-cuda-update/}{项目博客致谢}。
+\end{itemize}
+
+\section{论文与技能}
+\cvline{\textbf{论文：}J. Yang，\href{https://arxiv.org/abs/2603.18690}{TurboMem: High-Performance Lock-Free Memory Pool with Transparent Huge Page Auto-Merging for DPDK}，arXiv:2603.18690，2026。}
+\cvline{\textbf{技术：}C++、Python、Rust、TypeScript、Linux、DPDK、ef\_vi、FPGA 行情、Kafka、Redis、Kubernetes、Docker、Ansible、VS Code 扩展。}
+
+\end{document}

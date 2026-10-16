@@ -1,0 +1,43 @@
+# QuantEntry QD / QR 投递清单
+
+更新：2026-10-16。全量可筛选表见 [quantentry_targets.tsv](quantentry_targets.tsv)：QD 26 条、QR 59 条原始记录，按“公司＋岗位标题”合并 6 条交叉记录后为 **79 个唯一岗位**。岗位标题和学历标记来自 [QuantEntry 页面快照](quantentry_snapshot.json)（页面观察于 2026-10-14；该站标注最近完整核验为 2026-10-07）。官方链接列只填写另行核实过的具体 JD；空白表示还需从 QuantEntry 的“查看 JD”进入官网确认。
+
+候选人时间：**2026-10 起可每周 5 天、连续 6 个月实习；预计 2028-07 可正式全职；地点不限。** 申请表中须按实际情况填写博士在读、毕业年月、实习开始日期和全职入职日期。国内岗位优先用 `qd_zh.pdf` / `qr_zh.pdf`，国际岗位用 `qd_en.pdf` / `qr_en.pdf`；四份 PDF 位于 `../output/pdf/`，提交前从最新 TeX 重建。
+
+| 层级 | 数量 | 处理方式 |
+| --- | ---: | --- |
+| P0 | 17 | 研究/开发经历吻合，且现在值得打开官网核验并投递。 |
+| P1 | 30 | 方向相关，但实习档期、2028 届资格、岗位侧重或官网 JD 仍需核对。`2027` 实习批次不等于只招 2027 届。 |
+| P2 | 18 | 学位条件、全职入职时点或交易岗位匹配度存在明显疑问；先处理 P0/P1。 |
+| P3 | 3 | 标题明确写 `2027 届` 或 `final year 校招`，与 2028-07 预计毕业冲突；仅在官网确认可接受 2028 届时重评。 |
+| 已提交 | 11 | Jane Street 香港 QR、QRT 2027 QR / Trading 与 QD、Optiver 上海 Performance Researcher、Citadel 亚洲 PhD QR、九坤三岗、Jump Trading QR / C++ SWE / Python SWE：官网均显示申请已收到；不要重复提交。 |
+
+## 首轮重点
+
+| 岗位 | 简历 | 下一步 |
+| --- | --- | --- |
+| [Citadel — Quantitative Researcher, PhD Intern (Asia)](https://www.citadel.com/careers/details/quantitative-researcher-phd-intern-asia/) | QR 英 | **已提交**。本科 GPA 3.7/4.0；博士在读见英文 QR 简历。官网显示“Thank you for your application.” |
+| [Citadel Securities — Quantitative Researcher, PhD Intern (Asia)](https://www.citadelsecurities.com/careers/details/quantitative-researcher-phd-intern-asia/) | QR 英 | **待提交**。官网表单已填，但 Cloudflare 人机验证返回 Error 300030，未见成功回执；保留页面等待验证服务恢复。 |
+| [Optiver — 2027 Shanghai Performance Researcher Summer Internship](https://www.optiver.com/join-us/jobs/trading/shanghai/2027-shanghai-performance-researcher-summer-internship) | QD 英 | **已提交**。附英文简历与国科大研究生成绩单，官网显示“Your application has been received.” |
+| [Millennium — Off-Cycle Trading Intern, Quantitative Researcher, 2026 Shanghai](https://campusjobs.mlp.com/careers/job/755953958409-off-cycle-trading-intern-quantitative-researcher-2026-shanghai-shanghai-shanghai-china?domain=mlp.com) | QR 英 | 官网要求当前 BA/BS 或 MSc 在读；博士在读资格不明，先询问招聘方，不按本科/硕士在读申报。 |
+| [灵均投资 — 量化研究实习生（因子研究方向）](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/3d00a821-6321-4c36-9b90-c00239f31797) | QR 中 | **官网开放，未提交**。要求 Linux 下 Python/C++；结合已有灵均经历与分钟因子复现。 |
+| [灵均投资 — 量化开发实习生（C++）](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/d9aebfd6-d039-4fa9-b72a-d75ef199482a) | QD 中 | **官网开放，未提交**。要求 Linux C++11–20、编译及 STL；突出高频行情和工程实践。 |
+| [灵均投资 — 量化交易开发实习生](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/ffeeec1c-0cee-4901-b650-c98b63cf88d2) | QD 中 | **待提交**。表单已填并附中文简历；滑块验证尚未通过，未见官网成功回执。 |
+| [九坤投资 — Quant Developer实习生](https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/29cb25c4-c37d-44d1-acff-1d56d5dcfb73) | QD 中 | **已提交**，Moka 显示“已成功提交申请！”；博士在读如实申报。 |
+| [九坤投资 — 量化实现实习生](https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/afde83d2-9812-4ed7-a3d6-88e158698276) | QD 中 | **已提交**，Moka 显示“已成功提交申请！”。 |
+| [九坤投资 — 量化策略实习生](https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/0755d428-9754-442c-9a41-0360edf07e5c) | QR 中 | **已提交**，Moka 显示“已成功提交申请！”。九坤每 3 个月最多申请 3 岗，名额已用完。 |
+| [思勰投资 — 高性能计算开发实习生](https://app.mokahr.com/apply/sixiecapital/42909#/job/f8aa25fa-4d07-45ec-a709-86316d8ed1fc) | QD 中 | **官网开放，未提交**。要求 Linux C++、CPU/GPU 微架构及软硬协同；突出 DPDK 和低延迟系统。 |
+| 顽岩资产 — 量化研究日常实习生 | QR 中 | 当前可用时间与“日常实习”方向一致；核对最短周期。 |
+| [QRT — 2027 QR / Trading Internship or Graduate](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002) | QR 英 | **已提交**。邮件验证码通过后，官网显示“Thank you for applying. Your application has been received.” 选择 01/2027 起 6 个月实习；避免重复申请。 |
+| [QRT — 2027 Software Engineer / QD Internship or Graduate](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002) | QD 英 | **已提交（2026-10-16）**。邮箱验证码通过，官网显示“Your application has been received.” |
+| [Jump Trading — Campus Quantitative Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027900) | QR 英 | **已提交（2026-10-16）**。邮箱验证码通过，官网显示“Your application has been successfully received.” |
+| [Jump Trading — Campus C++ Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027860) | QD 英 | **已提交（2026-10-16）**。官网显示“Your application has been successfully received.” |
+| [Jump Trading — Campus Python Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027923) | QD 英 | **已提交（2026-10-16）**。官网显示“Your application has been successfully received.” |
+
+Jane Street 香港 [Quantitative Researcher 官方 JD](https://www.janestreet.com/join-jane-street/position/8623868002/)、QRT [2027 QR/Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002) 与 [QD](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002)、Optiver [2027 Performance Researcher](https://www.optiver.com/join-us/jobs/trading/shanghai/2027-shanghai-performance-researcher-summer-internship)、Citadel [PhD QR Intern](https://www.citadel.com/careers/details/quantitative-researcher-phd-intern-asia/)、九坤上述三岗及 Jump Trading 上述三岗均已投递成功，状态已写入 TSV。其余岗位在本清单中均为未提交或待官网核验，不能把 QuantEntry 收录等同于当前仍可申请。Optiver 上海 [QR Bachelor/Master 2027](https://prod-www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/quantitative-research-internship-bachelor-or-master-summer-2027-shanghai/)虽接受 2028 毕业，官网限定本科/硕士在读；当前博士在读需先问清资格。
+
+## 灵均与思勰官网核验（2026-10-15）
+
+两家官网 Moka 职位库中，TSV 对应的 **14 岗均显示开放，尚未提交**；每行已补具体 JD 链接和学位/技能要求。灵均 [Alpha 实习生招聘计划](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/feb71d3f-eaf6-4a04-9461-e9eec3f136a7) 明确招本硕博在校生，要求距毕业超过 6 个月、在北京或上海线下至少 2 个月，并设三段共 6 个月培养路径；候选人的 2028-07 毕业及 6 个月档期符合。灵均 [量化交易开发实习生](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/ffeeec1c-0cee-4901-b650-c98b63cf88d2) 要求本科及以上在校、C++ 和多线程，长期稳定出勤优先。思勰 [量化研究实习生](https://app.mokahr.com/apply/sixiecapital/42909#/job/41a5af1b-f204-4777-963b-3503be41226f) 要求本科及以上、统计/时间序列及 Python/C++；[C++ 系统开发实习生](https://app.mokahr.com/apply/sixiecapital/42909#/job/baf905b2-261e-48bf-9743-58370981b318) 要求 Modern C++20、Linux、低延迟通信。两家其他岗位的当前 JD 未写毕业届别或最短实习时长，申请时按实际 2028-07 毕业与 2026-10 起每周 5 天填写。
+
+逐岗操作：打开 TSV 的 P0 行 → 用已核实的官方 JD 或 QuantEntry“查看 JD”确认岗位仍开放、学位/毕业年和日期 → 选择对应 PDF → 填写真实的 2028-07 毕业及 2026-10 起六个月实习能力 → 提交后把状态改为“已提交＋日期”，保存确认页或邮件。跨 QD/QR 的 6 个岗位在 TSV 中各只保留一行。

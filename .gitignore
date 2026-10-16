@@ -4,3 +4,6 @@
 *.out
 *.xml
 *.synctex.gz
+resumes/.build/
+.DS_Store
+tmp/

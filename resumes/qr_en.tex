@@ -1,0 +1,73 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{resume_style}
+\begin{document}
+
+\cvname{Junyi Yang}
+\cvtagline{Quantitative Researcher | Market microstructure | Time-series factors and applied ML}
+\cvcontact{\href{mailto:jerryy959@outlook.com}{jerryy959@outlook.com} \quad|\quad
+  +86 138 8340 9060 \quad|\quad
+  \href{https://github.com/Jerryy959}{github.com/Jerryy959} \quad|\quad
+  \href{https://www.linkedin.com/in/jerryy959/}{LinkedIn}}
+
+\section{Education}
+\cventry{Institute of Computing Technology, Chinese Academy of Sciences}{2022--present}
+Ph.D. candidate in Computer Science and Technology (master-to-Ph.D. track since 2024); advisor: Ninghui Sun.
+\cventry{China University of Mining and Technology (Beijing)}{2018--2022}
+B.S., Information and Computational Science; minor in Computer Science. GPA 3.7/4.0; rank 2/110.
+
+\section{Quantitative Research Experience}
+\cventry{Lingjun Investment | Quantitative R\&D Engineer, Beijing}{Feb--Jun 2024}
+\begin{itemize}
+  \item Used TSFresh to extract more than 100 time-series features from market and financial data; screened candidate factors using correlation and information coefficient (IC).
+  \item Studied A-share limit-up order queues, modelling queue depth and order priority from tick-by-tick orders and trades to inform execution logic.
+  \item Worked with C++ ingestion of FPGA-sourced Level-2 market data and Kafka/Redis distribution, providing research-ready real-time and replayed data.
+\end{itemize}
+
+\cventry{KaFang Tech | Quantitative Intern, Shanghai}{Jan--Apr 2026}
+\begin{itemize}
+  \item Explored high-frequency futures strategies and execution infrastructure; investigated a CNN approach to gold-futures forecasting and Bayesian-prior-based validation.
+  \item Designed TurboMem, a lock-free DPDK memory-pool research project focused on huge pages and NUMA locality; published an \href{https://arxiv.org/abs/2603.18690}{arXiv preprint}.
+\end{itemize}
+
+\section{Independent Research and Products}
+\cventry{Polymarket | BTC 5-minute prediction-market making}{2025--2026}
+\begin{itemize}
+  \item Built a C++ real-time order-book pipeline; researched order-flow imbalance (OFI) and BTC spot-price signals for directional two-sided quotes.
+  \item Explored XGBoost classification of adverse-selection risk and evaluated fill/slippage constraints in a live trading prototype.
+\end{itemize}
+
+\cventry{Polaris | US-equity research and backtesting platform}{2025--2026}
+\begin{itemize}
+  \item Built an IBKR-connected research tool for factor analysis, backtests and portfolio review; extracted candidate signals from research reports and news with AI support.
+  \item Studied TWAP/VWAP execution trade-offs, including market impact and selection risk, and generated portfolio-adjustment suggestions from live positions.
+\end{itemize}
+
+\cventry{A-share minute-volume spectral factor replication}{Independent project}
+\begin{itemize}
+  \item Reproduced a published factor with FFT-based feature calculation, minute-data quality checks, point-in-time universe filtering, Rank IC and decile evaluation, and next-open shadow execution.
+  \item Audited and downloaded minute-data coverage for 546 A-share stocks; separated a small real-data smoke test from the pending long-horizon validation.
+\end{itemize}
+
+\cventry{BTCUSDT local factor/backtest research platform}{Independent project}
+\begin{itemize}
+  \item Built Python factor plug-ins, train/out-of-sample IC/ICIR diagnostics, cost-aware minute-bar backtests and shadow trade replay; documented data and fill-model limits.
+\end{itemize}
+
+\cventry{VCCFly | Founder and full-stack developer}{2026}
+\begin{itemize}
+  \item Researched Agent payment operations and used Codex to build/deploy a \href{https://vccfly.com}{Web3 digital-services platform} spanning inventory, checkout, stablecoin payment, fulfillment and support.
+  \item Prepared an 11-slide, source-cited market and partner deck, translating market sizing, business model and technical roadmap into a product presentation.
+\end{itemize}
+
+\section{AI Engineering and Publications}
+\cvline{\textbf{Microsoft Azure AI Platform (2024):} Built a VS Code Agent using Azure Copilot APIs for .NET-to-Python SDK test-code translation; combined prompting, code context and structured output.}
+\cvline{\textbf{Microsoft PromptFlow (2023):} Contributed React/TypeScript components and debugged data flow in a multi-Agent workflow product.}
+\cvline{\textbf{Publications:} J. Yang, \href{https://arxiv.org/abs/2603.18690}{TurboMem}, arXiv, 2026; K. Liu, Y. Zheng, \textbf{J. Yang} et al., \href{https://doi.org/10.3390/app112411951}{traffic-police gesture recognition with graph convolutional networks}, \textit{Applied Sciences}, 2021.}
+
+\section{Technical Skills}
+Python, C++, TSFresh, XGBoost, PyTorch, Pandas/NumPy, factor screening and backtesting, Level-2 order-book data, IBKR, Kafka, Redis, SQL, Linux, AI Agent workflows.
+
+\end{document}

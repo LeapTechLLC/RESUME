@@ -1,0 +1,78 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{resume_style}
+\begin{document}
+
+\cvname{Junyi Yang}
+\cvtagline{Quantitative Developer | Low-latency trading systems | AI engineering}
+\cvcontact{\href{mailto:jerryy959@outlook.com}{jerryy959@outlook.com} \quad|\quad
+  +86 138 8340 9060 \quad|\quad
+  \href{https://github.com/Jerryy959}{github.com/Jerryy959} \quad|\quad
+  \href{https://www.linkedin.com/in/jerryy959/}{LinkedIn}}
+
+\section{Education}
+\cventry{Institute of Computing Technology, Chinese Academy of Sciences}{2022--present}
+Ph.D. candidate in Computer Science and Technology (master-to-Ph.D. track since 2024); advisor: Ninghui Sun.
+\cventry{China University of Mining and Technology (Beijing)}{2018--2022}
+B.S., Information and Computational Science; minor in Computer Science. GPA 3.7/4.0; rank 2/110.
+
+\section{Professional Experience}
+\cventry{KaFang Tech | Quantitative Intern, Shanghai}{Jan--Apr 2026}
+\begin{itemize}
+  \item Designed and implemented \textbf{TurboMem}, a lock-free C++ memory pool for DPDK with transparent huge-page merging and NUMA-aware allocation; documented the design in an \href{https://arxiv.org/abs/2603.18690}{arXiv preprint}.
+  \item Worked on kernel-bypass data paths using DPDK and ef\_vi/Solarflare, and optimized multithreaded communication through CPU affinity and cache-line-aware layouts.
+  \item Built an offline LLM Agent and VS Code extension for an isolated development environment.
+\end{itemize}
+
+\cventry{Lingjun Investment | Quantitative R\&D Engineer, Beijing}{Feb--Jun 2024}
+\begin{itemize}
+  \item Implemented C++ ingestion of FPGA-sourced A-share Level-2 tick-by-tick orders and trades; designed Kafka/Redis distribution and replay for concurrent strategy subscribers.
+  \item Deployed a Kubernetes high-availability cluster (3 control-plane nodes and 10 workers) with Keepalived, storage, logging and monitoring; automated operations with Ansible, Shell and Python.
+  \item Supported research workflows through market-data preparation and factor/strategy implementation.
+\end{itemize}
+
+\cventry{Microsoft Asia Pacific R\&D | Azure AI Platform, Shanghai}{Jul--Oct 2024}
+\begin{itemize}
+  \item Built a VS Code Agent using Azure Copilot APIs to translate .NET Azure SDK test code into Python, integrating code selection, prompts, structured output and editor actions.
+\end{itemize}
+
+\cventry{Microsoft | PromptFlow, Beijing}{Sep--Dec 2023}
+\begin{itemize}
+  \item Contributed React/TypeScript components and diagnosed data-flow defects in a multi-Agent workflow platform.
+\end{itemize}
+
+\section{Selected Projects}
+\cventry{Polymarket BTC 5-minute market-making platform}{2025--2026}
+\begin{itemize}
+  \item Built a C++ real-time order-book feed and supporting infrastructure for directional two-sided quoting; studied order-flow imbalance, BTC spot signals and execution risk.
+\end{itemize}
+
+\cventry{VCCFly | Founder and full-stack developer}{2026}
+\begin{itemize}
+  \item Led Codex-assisted development and deployment of a \href{https://vccfly.com}{Web3 digital-services platform}, connecting inventory, checkout, payment, fulfillment and support.
+  \item Built Next.js/Prisma Agent Commerce APIs with OpenAPI, MCP and x402 interfaces, signed quotes, purchase policies, idempotent orders and auditable receipts.
+\end{itemize}
+
+\cventry{BTCUSDT local research/backtest platform | hft2}{Independent project}
+\begin{itemize}
+  \item Built a Python factor plug-in system, time-split IC/ICIR diagnostics, historical minute-bar backtesting and cost-aware trade replay with a research UI.
+\end{itemize}
+
+\cventry{Chrome State MCP | Agent/browser workflow platform}{2026--present}
+\begin{itemize}
+  \item Designed a TypeScript, Chrome MV3 and MCP bridge that reuses authenticated browser sessions; built a singleton daemon and resumable workflow runner for multiple Agent clients.
+\end{itemize}
+
+\cventry{Hvisor and Rust-CUDA | Open source}{2023--present}
+\begin{itemize}
+  \item Contributed Rust/AArch64 boot and hardware adaptation for \href{https://github.com/syswonder/hvisor}{Hvisor}, including ARM Cortex-A and FPGA ZCU102 bring-up.
+  \item Worked on Rust-CUDA toolchain, CUDA 12.x compatibility and CI; \href{https://rust-gpu.github.io/blog/2025/03/18/rust-cuda-update/}{acknowledged by the project}.
+\end{itemize}
+
+\section{Publications and Skills}
+\cvline{\textbf{Publication:} J. Yang, ``TurboMem: High-Performance Lock-Free Memory Pool with Transparent Huge Page Auto-Merging for DPDK,'' \href{https://arxiv.org/abs/2603.18690}{arXiv:2603.18690}, 2026.}
+\cvline{\textbf{Languages/systems:} C++, Python, Rust, TypeScript, Linux, DPDK, ef\_vi, FPGA feeds, Kafka, Redis, Kubernetes, Docker, Ansible, VS Code extensions.}
+
+\end{document}
