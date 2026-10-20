@@ -5,5 +5,7 @@
 *.xml
 *.synctex.gz
 resumes/.build/
+output/application/
+output/screenshots/
 .DS_Store
 tmp/
