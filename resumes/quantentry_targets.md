@@ -12,7 +12,7 @@
 | P3 | 3 | 标题明确写 `2027 届` 或 `final year 校招`，与 2028-07 预计毕业冲突；仅在官网确认可接受 2028 届时重评。 |
 | 已提交 | 21 | Jane Street 香港 QR、QRT 两岗、Optiver 上海 Performance Researcher、Citadel 亚洲 PhD QR、Citadel Securities 亚洲 PhD QR 与 SWE、九坤三岗、Jump Trading 三岗、灵均四岗、思勰三岗、顽岩量化开发。除思勰 QR 为用户确认完成且已关闭标签外，其余 20 岗均见官网成功页或已申请标记；避免重复提交。 |
 
-另有 **3 个官网直投岗位**不在 QuantEntry 的 79 岗快照中：Point72/Cubist QR 实习，以及 Millennium 香港、上海 AI Engineering 实习。三岗均已获官网成功回执，因此目前合计 **24 个**已提交或用户确认完成的申请，其中思勰 QR 尚待邮件复核。
+另有 **6 个官网直投岗位**不在 QuantEntry 的 79 岗快照中：Point72/Cubist QR、Millennium 香港与上海 AI Engineering、DV Trading 香港 QR、Graviton 2027 QR、DRW 新加坡 QR 实习。六岗均已获官网成功回执，因此目前合计 **27 个**已提交或用户确认完成的申请，其中思勰 QR 尚待邮件复核。
 
 ## 首轮重点
 
@@ -24,6 +24,9 @@
 | [Optiver — 2027 Shanghai Performance Researcher Summer Internship](https://www.optiver.com/join-us/jobs/trading/shanghai/2027-shanghai-performance-researcher-summer-internship) | QD 英 | **已提交**。附英文简历与国科大研究生成绩单，官网显示“Your application has been received.” |
 | [Optiver — Quantitative Trading Internship Summer 2027](https://www.optiver.com/join-us/jobs/trading/shanghai/quantitative-trading-internship-summer-2027-shanghai/) | QR 英 | **未提交，按用户选择暂缓**。Optiver 表单规定同一时间只能有一份活跃申请；保留已提交的 Performance Researcher。 |
 | [Point72/Cubist — Quantitative Researcher Intern](https://job-boards.greenhouse.io/point72/jobs/7297657002) | QR 英 | **已提交（2026-10-16）**。官网显示“Thank you for applying. Your application has been received.” 四个工作地点均选可接受；广告用途隐私选项选 No。该岗不计入 QuantEntry 的 79 岗快照。 |
+| [DV Trading — 2027 Quantitative Researcher Intern, Hong Kong](https://job-boards.greenhouse.io/dvtrading/jobs/4733877005) | QR 英 | **已提交（2026-10-20）**。附 QR 英文简历；如实填写无自营交易公司实习、香港需要工作签证担保。官网显示“Thank you for your interest in DV Trading! We've received your application”；回执截图见 `output/application/dv_qr_success_2026-10-20.png`。该岗不计入 QuantEntry 的 79 岗快照。 |
+| [Graviton Research Capital — 2027 Summer Internship, Quantitative Researcher](https://job-boards.greenhouse.io/globalcampus/jobs/8780785002) | QR 英 | **已提交（2026-10-20）**。邮箱验证码通过；填写全国大学生数学竞赛数学类甲组北京市一等奖、全国高中数学联赛二等奖。官网进入申请确认页；回执截图见 `output/application/graviton_qr_success_2026-10-20.png`。该岗不计入 QuantEntry 的 79 岗快照。 |
+| [DRW — Quantitative Research Intern, Singapore](https://job-boards.greenhouse.io/drweng/jobs/8014915) | QR 英 | **已提交（2026-10-20）**。附 QR 英文简历；如实填写博士学籍及新加坡工作签证需求。邮箱验证码通过后，官网显示“Thank you for applying. Your application has been received.”；回执截图见 `output/application/drw_qr_success_2026-10-20.png`。该岗不计入 QuantEntry 的 79 岗快照。 |
 | [Millennium — Off-Cycle Trading Intern, Quantitative Researcher, 2026 Shanghai](https://campusjobs.mlp.com/careers/job/755953958409-off-cycle-trading-intern-quantitative-researcher-2026-shanghai-shanghai-shanghai-china?domain=mlp.com) | QR 英 | 官网要求当前 BA/BS 或 MSc 在读；博士在读资格不明，先询问招聘方，不按本科/硕士在读申报。 |
 | [灵均投资 — 量化研究实习生（因子研究方向）](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/3d00a821-6321-4c36-9b90-c00239f31797) | QR 中 | **已提交（2026-10-16）**。Moka 官网显示“已成功提交申请！”。 |
 | [灵均投资 — 量化开发实习生（C++）](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/d9aebfd6-d039-4fa9-b72a-d75ef199482a) | QD 中 | **已提交（2026-10-17）**。QD 中文简历、北京意向；用户完成滑块后，Moka 官网显示“已成功提交申请！”，回执截图见 `output/application/lingjun_cpp_success_2026-10-17.png`。 |
