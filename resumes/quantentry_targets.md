@@ -1,18 +1,18 @@
 # QuantEntry QD / QR 投递清单
 
-更新：2026-10-20。全量可筛选表见 [quantentry_targets.tsv](quantentry_targets.tsv)：QD 26 条、QR 59 条原始记录，按“公司＋岗位标题”合并 6 条交叉记录后为 **79 个唯一岗位**。岗位标题和学历标记来自 [QuantEntry 页面快照](quantentry_snapshot.json)（页面观察于 2026-10-14；该站标注最近完整核验为 2026-10-07）。官方链接列只填写另行核实过的具体 JD；空白表示还需从 QuantEntry 的“查看 JD”进入官网确认。
+更新：2026-10-21。全量可筛选表见 [quantentry_targets.tsv](quantentry_targets.tsv)：QD 26 条、QR 59 条原始记录，按“公司＋岗位标题”合并 6 条交叉记录后为 **79 个唯一岗位**。岗位标题和学历标记来自 [QuantEntry 页面快照](quantentry_snapshot.json)（页面观察于 2026-10-14；该站标注最近完整核验为 2026-10-07）。官方链接列只填写另行核实过的具体 JD；空白表示还需从 QuantEntry 的“查看 JD”进入官网确认。
 
 候选人时间：**2026-10 起可每周 5 天、连续 6 个月实习；预计 2028-07 可正式全职；地点不限。** 申请表中须按实际情况填写博士在读、毕业年月、实习开始日期和全职入职日期。国内岗位优先用 `qd_zh.pdf` / `qr_zh.pdf`，国际岗位用 `qd_en.pdf` / `qr_en.pdf`；四份 PDF 位于 `../output/pdf/`，提交前从最新 TeX 重建。
 
 | 层级 | 数量 | 处理方式 |
 | --- | ---: | --- |
 | P0 | 9 | 研究/开发经历吻合，且现在值得打开官网核验并投递。 |
-| P1 | 28 | 方向相关，但实习档期、2028 届资格、岗位侧重或官网 JD 仍需核对。`2027` 实习批次不等于只招 2027 届。 |
+| P1 | 26 | 方向相关，但实习档期、2028 届资格、岗位侧重或官网 JD 仍需核对。`2027` 实习批次不等于只招 2027 届。 |
 | P2 | 18 | 学位条件、全职入职时点或交易岗位匹配度存在明显疑问；先处理 P0/P1。 |
 | P3 | 3 | 标题明确写 `2027 届` 或 `final year 校招`，与 2028-07 预计毕业冲突；仅在官网确认可接受 2028 届时重评。 |
-| 已提交 | 22 | Jane Street 香港 QR、QRT 两岗、Optiver 上海 Performance Researcher、Citadel 亚洲 PhD QR、Citadel Securities 亚洲 PhD QR 与 SWE、九坤三岗、Jump Trading 三岗、灵均五岗、思勰三岗、顽岩量化开发。除思勰 QR 为用户确认完成且已关闭标签外，其余 21 岗均见官网成功页或已申请标记；避免重复提交。 |
+| 已提交 | 23 | Jane Street 香港 QR、QRT 两岗、Optiver 上海 Performance Researcher、Citadel 亚洲 PhD QR、Citadel Securities 亚洲 PhD QR 与 SWE、九坤三岗、Jump Trading 三岗、灵均五岗、思勰四岗、顽岩量化开发。思勰 QR 为用户确认完成且已关闭标签；思勰交易分析师在官网投递记录中处于“初筛”，重试提示重复申请。其余 21 岗均见官网成功页或已申请标记；避免重复提交。 |
 
-另有 **6 个官网直投岗位**不在 QuantEntry 的 79 岗快照中：Point72/Cubist QR、Millennium 香港与上海 AI Engineering、DV Trading 香港 QR、Graviton 2027 QR、DRW 新加坡 QR 实习。六岗均已获官网成功回执，因此目前合计 **28 个**已提交或用户确认完成的申请，其中思勰 QR 尚待邮件复核。
+另有 **6 个官网直投岗位**不在 QuantEntry 的 79 岗快照中：Point72/Cubist QR、Millennium 香港与上海 AI Engineering、DV Trading 香港 QR、Graviton 2027 QR、DRW 新加坡 QR 实习。六岗均已获官网成功回执，因此目前合计 **29 个**已提交或用户确认完成的申请，其中思勰 QR 尚待邮件复核。思勰交易分析师原申请的“最近公司”误填为 VCCFly；重试未覆盖原记录，需单独更正。
 
 ## 首轮重点
 
@@ -38,6 +38,7 @@
 | [思勰投资 — 高性能计算开发实习生](https://app.mokahr.com/apply/sixiecapital/42909#/job/f8aa25fa-4d07-45ec-a709-86316d8ed1fc) | QD 中 | **已提交（2026-10-16）**。Moka 官网显示“已成功提交申请！”。 |
 | [思勰投资 — 琢玉计划 C++ 系统开发实习生](https://app.mokahr.com/apply/sixiecapital/42909#/job/baf905b2-261e-48bf-9743-58370981b318) | QD 中 | **已提交（2026-10-16）**。Moka 官网显示“已成功提交申请！”。 |
 | [思勰投资 — 琢玉计划量化研究实习生](https://app.mokahr.com/apply/sixiecapital/42909#/job/41a5af1b-f204-4777-963b-3503be41226f) | QR 中 | **用户确认提交（2026-10-16）**。完成滑块后关闭标签，未独立核对成功页；待确认邮件。 |
+| [思勰投资 — 琢玉计划交易分析师实习生](https://app.mokahr.com/apply/sixiecapital/42909#/job/ca6c9d7a-424b-4be1-bf83-1b6ca7e3c2d5) | QR 中 | **已有投递记录（2026-10-21）**。官网投递记录显示“初筛”；重试时提示“重复申请”。已提交的详情仍将 VCCFly 误填为最近公司及“创始人、全栈开发”；更正后重试未覆盖原申请。更正邮件草稿已备妥，按用户选择暂不发送。截图见 `output/application/sixie_analyst_duplicate_2026-10-21.png`。 |
 | 顽岩资产 — 量化研究日常实习生 | QR 中 | 当前可用时间与“日常实习”方向一致；核对最短周期。 |
 | [顽岩资产 — 量化开发实习生](https://recruit.wanyantech.com/campus/m/position/7678252490148268324/detail) | QD 中 | **已提交（2026-10-20）**。附 QD 中文简历，意向城市上海，博士学籍 09/2024–07/2028；官网显示“感谢你的投递／简历已收到”。回执截图见 `output/application/wanyan_qd_success_2026-10-20.png`。 |
 | [乾象投资 — AI Amplify Engineer 实习](https://www.qianxiang.cn/join-amplify/) | QD 中 | **官网投递入口已停止招聘（2026-10-17）**。官网「投递实习」进入 Moka 后显示岗位已停止招聘；未上传或提交资料。 |
