@@ -6,7 +6,7 @@ P2	学历待确认	QR	Millennium	Off-Cycle Trading Intern - Quantitative Researc
 已提交	高度匹配	QD	九坤投资	Quant Developer实习生	硕士	官网硕士及以上学历；博士在读可按事实申报	qd_zh.pdf	https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/29cb25c4-c37d-44d1-acff-1d56d5dcfb73	已提交（2026-10-15）	Moka官网显示“已成功提交申请！”；QD中文简历和结构化经历已提交	QD11
 P2	学历不符	QD	九坤投资	交易开发实习生	本科	官网明确本科/硕士在读，当前博士在读	qd_zh.pdf	https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/3a9596e9-7c18-4f7b-895e-3f72a2e08809	未提交（学历不符）	不占用九坤3岗名额；如要申请先向招聘方确认博士资格	QD05
 已提交	高度匹配	QD	九坤投资	量化实现实习生	未注明	官网未限定学历；C++/Linux/回测及交易系统高度匹配	qd_zh.pdf	https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/afde83d2-9812-4ed7-a3d6-88e158698276	已提交（2026-10-15）	Moka官网显示“已成功提交申请！”；QD中文简历和结构化经历已提交	QD07
-P0	高度匹配	QD	九坤投资	量化实现实习生（交易开发方向）	本科	日常/长期实习；开始/时长待核	qd_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QD08
+暂缓	高度匹配	QD	九坤投资	量化实现实习生（交易开发方向）	本科	日常/长期实习；开始/时长待核	qd_zh.pdf		暂缓（九坤每3个月最多投3岗；已投满）	待名额恢复后核对官网学历条件及岗位是否仍开放	QD08
 P2	学历不符	QD	九坤投资	量化开发实习生（AI 平台方向）	本科	官网明确2027/2028届本科或硕士在读，当前博士在读	qd_zh.pdf	https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/fb0f1802-596c-4a46-9958-f2e52b68d6b4	未提交（学历不符）	不占用九坤3岗名额；如要申请先向招聘方确认博士资格	QD06
 已提交	高度匹配	QR	乾象投资	量化研究实习生	未注明	官网全职实习至少3个月；2028届未排除	qr_zh.pdf	https://app.mokahr.com/apply/metabit-trading/26108#/job/15898115-76a0-4722-8be1-837f9ae44303	已提交（2026-10-21；官网Application has been submitted successfully）	附QR中文简历；回执 output/application/qianxiang_qr_success_2026-10-21.png；避免重复投递	QR29
 已提交	高度匹配	QR	思勰投资	琢玉计划 - 量化研究实习生	本科	本科及以上；统计/时间序列、Python或C++；官网未写届别/时长	qr_zh.pdf	https://app.mokahr.com/apply/sixiecapital/42909#/job/41a5af1b-f204-4777-963b-3503be41226f	已提交（2026-10-16；用户确认滑块完成后关闭标签，未独立核对成功页）	QR中文简历已上传；用户确认提交，待确认邮件核对，避免重复投递	QR34
@@ -19,12 +19,12 @@ P2	资格待核	QR	灵均投资	量化研究实习生（机器学习方向）	�
 P0	高度匹配	QR	衍复投资	策略研究员（可实习），上海	未注明	官网长期招聘；在校生可留用实习或暑期实习	qr_zh.pdf	https://yanfu.jobs.feishu.cn/index/position/7631023009179928875/detail	未提交（2026-10-21飞书登录安全验证空白，重载后仍未显示）	候选人登录验证码未发出；可待官网验证恢复后重试或另议官方邮箱途径	QR41
 已提交	高度匹配	QR	非凸科技	策略研究实习生-上海，上海	本科	官网要求2027年及以后毕业、每周至少4天、连续至少6个月；候选人满足	qr_zh.pdf	https://app.mokahr.com/social-recruitment/ftkj/146869#/job/06cbc34e-b702-4ae2-9f4b-bac917a2b851	已提交（2026-10-21；官网显示已成功提交申请）	用户完成滑块；投递记录显示申请成功；回执 output/application/ft_shanghai_qr_success_2026-10-21.png；避免重复投递	QR09
 已提交	高度匹配	QR	非凸科技	策略研究实习生-北京，北京	本科	官网要求2027年及以后毕业、每周至少4天、连续至少6个月；候选人满足	qr_zh.pdf	https://app.mokahr.com/social-recruitment/ftkj/146869#/job/b4444303-ea86-4a12-a1e2-49e2c4bc2901	已提交（2026-10-21；官网显示已成功提交申请）	旧表单加载卡住后重开；用户完成滑块；回执 output/application/ft_beijing_qr_success_2026-10-21.png；避免重复投递	QR08
-P0	高度匹配	QR	非凸科技	策略研究实习生-深圳，深圳	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR10
+暂缓	高度匹配	QR	非凸科技	策略研究实习生-深圳，深圳	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		暂缓（用户选择只投北京和上海）	不提交深圳岗位，除非用户改变城市选择	QR10
 已提交	高度匹配	QD	顽岩资产	量化开发实习生，北京 / 上海	本科	官网要求2027年或以后毕业；每周至少4天、至少2个月	qd_zh.pdf	https://recruit.wanyantech.com/campus/m/position/7678252490148268324/detail	已提交（2026-10-20；官网显示“感谢你的投递／简历已收到”）	已附QD中文简历；回执见output/application/wanyan_qd_success_2026-10-20.png，避免重复申请	QD21
-P0	高度匹配	QR	顽岩资产	量化研究日常实习生，上海	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR36
-P0	高度匹配	QR	黑翼资产	策略研究员实习生（股票），北京 / 上海 / 成都	硕士	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR11
+暂缓	高度匹配	QR	顽岩资产	量化研究日常实习生，上海	本科	官网2026-10-21显示开放；Python、量化研究或实习经历匹配	qr_zh.pdf	https://recruit.wanyantech.com/campus/position/7678635765102774578/detail	不投递（用户2026-10-21明确不投这家公司）	不再推荐顽岩新增岗位；保留此前已提交的量化开发申请记录	QR36
+P2	官网待核验	QR	黑翼资产	策略研究员实习生（股票），北京 / 上海 / 成都	硕士	2026-10-21官网仅列招聘类别，未核实该具体实习岗位仍开放	qr_zh.pdf	https://blackwingasset.com/index.php?a=lists&c=index&catid=23&m=content	未提交（官网未找到该岗位的有效申请入口）	待官网发布具体岗位；不按第三方旧职位直接投递	QR11
 已提交	高度匹配	QD	Citadel Securities	Software Engineer – Intern (Asia)，香港 / 新加坡	本科	暑期实习；毕业年份待核	qd_en.pdf	https://www.citadelsecurities.com/careers/details/software-engineer-intern-asia/	已提交（2026-10-17；用户手动完成验证；原申请标签进入官网感谢申请页）	避免重复投递；官网回执截图 output/application/citsec_swe_thankyou_2026-10-17.png	QD22
-P1	高度匹配	QR	Cubist	Quantitative Researcher - Intern，伦敦 / 香港 / 东京 / 巴黎	未注明	国际实习；2028届资格与时点待核	qr_en.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR47
+已提交	高度匹配	QR	Cubist	Quantitative Researcher - Intern，伦敦 / 香港 / 东京 / 巴黎	未注明	2026-10-16提交的Point72/Cubist岗位；四地均选可接受	qr_en.pdf	https://job-boards.greenhouse.io/point72/jobs/7297657002	已提交（2026-10-16；官网显示Your application has been received）	与Point72/Cubist官网直投为同一职位，避免重复投递	QR47
 已提交	高度匹配	QR	Jump	Campus Quantitative Researcher (Intern)，香港 / 上海	本科	官网10周项目，接受本科及研究生；2028毕业申请表待核	qr_en.pdf	https://www.jumptrading.com/hr/job?gh_jid=8027900	已提交（2026-10-16；邮箱验证通过；官网显示Your application has been successfully received）	QR英文简历已提交；等待确认邮件，避免重复投递	QR50
 P1	高度匹配	QR	Jump	Campus Quantitative Researcher (Off-Cycle - Winter/Spring 2027 Intern) ，香港 / 上海	本科	2027批次/夏季；2028届资格与开始日期待核	qr_en.pdf		未提交/待官网核验	核对2028届资格与档期	QR51
 P2	学历不符	QD	Millennium	2027 Quantitative Developer Intern, Hong Kong，香港	本科	官网要求当前本科或硕士在读；博士在读不符，除非招聘方确认例外	qd_en.pdf	https://campusjobs.mlp.com/careers/job/755957854172	未提交（官网学历条件不符；2026-10-16核验）	不按本科/硕士在读申报；如有意先向招聘方确认博士资格	QD25
