@@ -8,17 +8,17 @@ P2	学历不符	QD	九坤投资	交易开发实习生	本科	官网明确本科/
 已提交	高度匹配	QD	九坤投资	量化实现实习生	未注明	官网未限定学历；C++/Linux/回测及交易系统高度匹配	qd_zh.pdf	https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/afde83d2-9812-4ed7-a3d6-88e158698276	已提交（2026-10-15）	Moka官网显示“已成功提交申请！”；QD中文简历和结构化经历已提交	QD07
 P0	高度匹配	QD	九坤投资	量化实现实习生（交易开发方向）	本科	日常/长期实习；开始/时长待核	qd_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QD08
 P2	学历不符	QD	九坤投资	量化开发实习生（AI 平台方向）	本科	官网明确2027/2028届本科或硕士在读，当前博士在读	qd_zh.pdf	https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/fb0f1802-596c-4a46-9958-f2e52b68d6b4	未提交（学历不符）	不占用九坤3岗名额；如要申请先向招聘方确认博士资格	QD06
-P0	高度匹配	QR	乾象投资	量化研究实习生	未注明	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR29
+已提交	高度匹配	QR	乾象投资	量化研究实习生	未注明	官网全职实习至少3个月；2028届未排除	qr_zh.pdf	https://app.mokahr.com/apply/metabit-trading/26108#/job/15898115-76a0-4722-8be1-837f9ae44303	已提交（2026-10-21；官网Application has been submitted successfully）	附QR中文简历；回执 output/application/qianxiang_qr_success_2026-10-21.png；避免重复投递	QR29
 已提交	高度匹配	QR	思勰投资	琢玉计划 - 量化研究实习生	本科	本科及以上；统计/时间序列、Python或C++；官网未写届别/时长	qr_zh.pdf	https://app.mokahr.com/apply/sixiecapital/42909#/job/41a5af1b-f204-4777-963b-3503be41226f	已提交（2026-10-16；用户确认滑块完成后关闭标签，未独立核对成功页）	QR中文简历已上传；用户确认提交，待确认邮件核对，避免重复投递	QR34
 已提交	高度匹配	QD	思勰投资	高性能计算开发实习生	本科	本科及以上；Linux C++、CPU/GPU微架构、软硬协同；官网未写届别/时长	qd_zh.pdf	https://app.mokahr.com/apply/sixiecapital/42909#/job/f8aa25fa-4d07-45ec-a709-86316d8ed1fc	已提交（2026-10-16；Moka官网显示“已成功提交申请！”）	QD中文简历已提交；等待确认邮件，避免重复投递	QD18
 已提交	高度匹配	QR	灵均投资	Alpha实习生招聘计划，北京 / 上海	本科	本硕博在校；距毕业大于6个月；北京/上海线下至少2个月，官网全年滚动；计划分3段共6个月	qr_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/feb71d3f-eaf6-4a04-9461-e9eec3f136a7	已提交（2026-10-16；Moka官网显示“已成功提交申请！”）	QR中文简历已提交；等待确认邮件，避免重复投递	QR25
 已提交	高度匹配	QD	灵均投资	量化交易开发实习生	本科	本科及以上在校；长期稳定出勤优先；C++、多线程	qd_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/ffeeec1c-0cee-4901-b650-c98b63cf88d2	已提交（2026-10-16；Moka官网显示“已成功提交申请！”）	QD中文简历已提交；等待确认邮件，避免重复投递	QD12
 已提交	高度匹配	QD	灵均投资	量化开发实习生（C++）	未注明	官网开放；C++11–20、Linux、编译/STL；未写毕业届别或最短时长	qd_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/d9aebfd6-d039-4fa9-b72a-d75ef199482a	已提交（2026-10-17；Moka官网显示“已成功提交申请！”）	QD中文简历与北京意向已提交；回执截图 output/application/lingjun_cpp_success_2026-10-17.png	QD13
 已提交	高度匹配	QR	灵均投资	量化研究实习生（因子研究方向）	未注明	官网开放；计算机/数理等相关专业，Linux下Python/C++；未写届别/时长	qr_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/3d00a821-6321-4c36-9b90-c00239f31797	已提交（2026-10-16；Moka官网显示“已成功提交申请！”）	QR中文简历已提交；等待确认邮件，避免重复投递	QR24
-P0	高度匹配	QR	灵均投资	量化研究实习生（机器学习方向）	未注明	官网开放；机器学习学术研究与实践；JD要求顶会期刊论文，未写届别/时长	qr_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/a02f927c-6bea-4c1d-8dac-16e580bdb3c5	未提交（官网开放；2026-10-15核验）	核对顶会论文经历与岗位要求后，用QR中文简历投递	QR21
-P0	高度匹配	QR	衍复投资	策略研究员（可实习），上海	未注明	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR41
-P0	高度匹配	QR	非凸科技	策略研究实习生-上海，上海	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR09
-P0	高度匹配	QR	非凸科技	策略研究实习生-北京，北京	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR08
+P2	资格待核	QR	灵均投资	量化研究实习生（机器学习方向）	未注明	官网2026-10-21仍开放；JD将顶会期刊论文列为明确要求；现有论文为arXiv和Applied Sciences	qr_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/a02f927c-6bea-4c1d-8dac-16e580bdb3c5	未提交（论文门槛不符）	如有符合JD的顶会期刊论文再重评；避免把arXiv误写为顶会	QR21
+P0	高度匹配	QR	衍复投资	策略研究员（可实习），上海	未注明	官网长期招聘；在校生可留用实习或暑期实习	qr_zh.pdf	https://yanfu.jobs.feishu.cn/index/position/7631023009179928875/detail	未提交（2026-10-21飞书登录安全验证空白，重载后仍未显示）	候选人登录验证码未发出；可待官网验证恢复后重试或另议官方邮箱途径	QR41
+已提交	高度匹配	QR	非凸科技	策略研究实习生-上海，上海	本科	官网要求2027年及以后毕业、每周至少4天、连续至少6个月；候选人满足	qr_zh.pdf	https://app.mokahr.com/social-recruitment/ftkj/146869#/job/06cbc34e-b702-4ae2-9f4b-bac917a2b851	已提交（2026-10-21；官网显示已成功提交申请）	用户完成滑块；投递记录显示申请成功；回执 output/application/ft_shanghai_qr_success_2026-10-21.png；避免重复投递	QR09
+已提交	高度匹配	QR	非凸科技	策略研究实习生-北京，北京	本科	官网要求2027年及以后毕业、每周至少4天、连续至少6个月；候选人满足	qr_zh.pdf	https://app.mokahr.com/social-recruitment/ftkj/146869#/job/b4444303-ea86-4a12-a1e2-49e2c4bc2901	已提交（2026-10-21；官网显示已成功提交申请）	旧表单加载卡住后重开；用户完成滑块；回执 output/application/ft_beijing_qr_success_2026-10-21.png；避免重复投递	QR08
 P0	高度匹配	QR	非凸科技	策略研究实习生-深圳，深圳	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR10
 已提交	高度匹配	QD	顽岩资产	量化开发实习生，北京 / 上海	本科	官网要求2027年或以后毕业；每周至少4天、至少2个月	qd_zh.pdf	https://recruit.wanyantech.com/campus/m/position/7678252490148268324/detail	已提交（2026-10-20；官网显示“感谢你的投递／简历已收到”）	已附QD中文简历；回执见output/application/wanyan_qd_success_2026-10-20.png，避免重复申请	QD21
 P0	高度匹配	QR	顽岩资产	量化研究日常实习生，上海	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR36
@@ -32,7 +32,7 @@ P2	学历不符	QR	Millennium	2027 Quantitative Researcher Intern, Hong Kong，�
 已提交	高度匹配	QR	QRT	2027 – Internship or Graduate, Quantitative Research and Trading ，香港 / 新加坡 / 上海 / 北京	本科	2027批次；预计2028-07毕业，拟2027-01起实习6个月	qr_en.pdf	https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002	已提交（2026-10-15；官网显示Your application has been received）	邮件验证码通过；避免重复提交	QR59
 已提交	高度匹配	QD	QRT	2027 – Internship or Graduate, Software Engineer and Quantitative Developer，香港 / 新加坡	本科	博士在读；预计2028-07毕业，拟2027-01起实习6个月	qd_en.pdf	https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002	已提交（2026-10-16；邮箱验证通过；官网显示Your application has been received）	QD英文简历已提交；等待确认邮件，避免重复投递	QD26
 P1	高度匹配	QR	世纪前沿	量化研究员Quantitative Researcher（应届/实习），深圳 / 上海 / 北京	硕士	应届/实习双路径；核对2028毕业资格	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR31
-P1	高度匹配	QR	佳期投资	2027【Quant实习岗】量化研究实习生 - 上海，上海	本科	2027批次/夏季；2028届资格与开始日期待核	qr_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QR01
+已提交	高度匹配	QR	佳期投资	2027【Quant实习岗】量化研究实习生 - 上海，上海	本科	官网明确预计2028年毕业的本硕博在读生可申请；开始与时长未注明	qr_zh.pdf	https://careers.jqinvestments.com/campus/position/7615863838331865363/detail	已提交（2026-10-21；官网显示感谢你的投递／简历已收到）	已更正博士与本科日期、补充灵均及卡方实习；回执 output/application/jiaqi_shanghai_qr_success_2026-10-21.png；避免重复投递	QR01
 P1	高度匹配	QR	佳期投资	2027【Quant实习岗】量化研究实习生 - 北京，北京	本科	2027批次/夏季；2028届资格与开始日期待核	qr_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QR02
 P1	高度匹配	QD	佳期投资	2027【Tech实习岗】量化开发实习生 - 上海，上海	本科	2027批次/夏季；2028届资格与开始日期待核	qd_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QD02
 P1	高度匹配	QD	佳期投资	2027【Tech实习岗】量化开发实习生 - 北京，北京	本科	2027批次/夏季；2028届资格与开始日期待核	qd_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QD01
@@ -47,16 +47,16 @@ P1	中等匹配	QD	九坤投资	QD实习生-策略组合方向	未注明	日常/
 P1	中等匹配	QD/QR	九坤投资	数据科学实习	未注明	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QD09+QR17
 P1	中等匹配	QR	九坤投资	量化分析实习生	未注明	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR16
 已提交	高度匹配	QR	九坤投资	量化策略实习生	未注明	官网未限定学历；因子/模型/组合研究方向匹配	qr_zh.pdf	https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/0755d428-9754-442c-9a41-0360edf07e5c	已提交（2026-10-15）	Moka官网显示“已成功提交申请！”；QR中文简历和结构化经历已提交；九坤3个月3岗名额已用完	QR15
-P1	中等匹配	QD	乾象投资	软件开发实习生，中国	本科	日常/长期实习；开始/时长待核	qd_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QD17
+已提交	高度匹配	QD	乾象投资	软件开发实习生，中国	本科	官网本科及以上；未注明毕业届别或最短实习时长	qd_zh.pdf	https://app.mokahr.com/apply/metabit-trading/26108#/job/6dba401f-132e-4ba1-bfc0-bc44690fc467	已提交（2026-10-21；官网Application has been submitted successfully）	附QD中文简历、北京意向；回执 output/application/qianxiang_qd_success_2026-10-21.png；避免重复投递	QD17
 P1	待核	QR	北京正定	星锐计划-2027/2028届	未注明	标题覆盖2028届；岗位方向待核	qr_zh.pdf		未提交/待官网核验	核对具体团队与实习/全职安排	QR06
 P1	中等匹配	QR	微观博易	量化交易实习生Quant Trader -上海，上海	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR40
 已提交	中等匹配	QD	思勰投资	琢玉计划 - C++系统开发实习生	本科	本科及以上；Modern C++20、Linux、低延迟通信与交易系统；官网未写届别/时长	qd_zh.pdf	https://app.mokahr.com/apply/sixiecapital/42909#/job/baf905b2-261e-48bf-9743-58370981b318	已提交（2026-10-16；Moka官网显示“已成功提交申请！”）	QD中文简历已提交；等待确认邮件，避免重复投递	QD20
 已提交	中等匹配	QD/QR	思勰投资	琢玉计划 - 交易分析师实习生	本科	本科及以上；Python/数据库、组合归因与策略管理；官网未写届别/时长	qr_zh.pdf	https://app.mokahr.com/apply/sixiecapital/42909#/job/ca6c9d7a-424b-4be1-bf83-1b6ca7e3c2d5	已有投递记录（2026-10-21；官网投递记录显示初筛，重试提示重复申请）	原申请详情仍将VCCFly误填为最近公司/创始人；本次更正表单被判重复申请，不能视为更新原记录；截图output/application/sixie_analyst_duplicate_2026-10-21.png	QD19+QR33
-P1	中等匹配	QR	思勰投资	琢玉计划 - 机器学习研究实习生	本科	本科及以上；ML理论、PyTorch/TensorFlow、量化预测；顶会论文加分；官网未写届别/时长	qr_zh.pdf	https://app.mokahr.com/apply/sixiecapital/42909#/job/356c34c7-5644-4e5a-89ca-14e218ec604d	未提交（官网开放；2026-10-15核验）	按QR中文简历投递；突出机器学习研究与量化应用	QR32
+已提交	中等匹配	QR	思勰投资	琢玉计划 - 机器学习研究实习生	本科	本科及以上；ML理论、PyTorch/TensorFlow、量化预测；顶会论文加分；官网未写届别/时长	qr_zh.pdf	https://app.mokahr.com/apply/sixiecapital/42909#/job/356c34c7-5644-4e5a-89ca-14e218ec604d	已提交（2026-10-21）	附更正后的QR中文简历；表单最近公司卡方科技、博士学籍2024-09至2028-07；官网成功页；回执output/application/sixie_ml_success_2026-10-21.png	QR32
 P1	中等匹配	QD/QR	洛书投资	量化实习生（日常）	未注明	日常/长期实习；开始/时长待核	qr_zh.pdf（按JD可改QD）		未提交/待官网核验	从QuantEntry查看JD并核对官网	QD14+QR26
 P1	中等匹配	QD/QR	洛书投资	量化实习生（长期）	未注明	日常/长期实习；开始/时长待核	qr_zh.pdf（按JD可改QD）		未提交/待官网核验	从QuantEntry查看JD并核对官网	QD15+QR27
 已提交	中等匹配	QR	灵均投资	量化研究实习生--CTA方向	未注明	官网开放；期货因子研究，Linux下Python/C++；未写届别/时长	qr_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/e6241710-a680-4b33-8000-a694714be3b1	已提交（2026-10-21；Moka官网显示“已成功提交申请！”）	QR中文简历与北京意向已提交；回执截图 output/application/lingjun_cta_success_2026-10-21.png，避免重复申请	QR19
-P1	中等匹配	QR	灵均投资	量化研究实习生（期权方向）	未注明	官网开放；要求了解期权，Linux下Python/C++；未写届别/时长	qr_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/d849de5d-41f7-4fb9-ae4a-b9518719298b	未提交（官网开放；2026-10-15核验）	核对期权知识与项目经历后投递QR中文简历	QR23
+已提交	中等匹配	QR	灵均投资	量化研究实习生（期权方向）	未注明	官网开放；要求了解期权，Linux下Python/C++；未写届别/时长	qr_zh.pdf	https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/d849de5d-41f7-4fb9-ae4a-b9518719298b	已提交（2026-10-21）	上传更正后的QR中文简历，北京意向；官网显示已成功提交申请；回执output/application/lingjun_options_success_2026-10-21.png	QR23
 P1	中等匹配	QR	非凸科技	策略分析师实习生，北京 / 上海 / 深圳	本科	日常/长期实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR07
 P1	中等匹配	QR	黑翼资产	机器学习实习生（CTA），北京 / 上海 / 成都	硕士	日常实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	核对建模深度与团队方向	QR14
 P1	中等匹配	QR	黑翼资产	机器学习实习生（股票），北京 / 上海 / 成都	硕士	日常实习；开始/时长待核	qr_zh.pdf		未提交/待官网核验	核对建模深度与团队方向	QR13
