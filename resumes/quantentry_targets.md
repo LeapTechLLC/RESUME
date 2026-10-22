@@ -29,6 +29,21 @@
 
 **Trexquant（确认邮件 2026-10-22 23:09）**：北京「2027 Summer Quantitative Researcher Intern」已通过 Workable 提交 QR 英文简历及申请问答。提交页面曾卡在加载状态，但随后收到 Workable 确认邮件，已可确认为投递成功；邮件截图见 `output/application/trexquant_qr_workable_success_email_2026-10-23.png`。该岗不在 QuantEntry 的 79 岗快照中，计入上述 10 个官网直投。
 
+**2026-10-23 新核实的官网候选岗位（均未提交，不计入 44 份）**：
+
+| 官网岗位 | 匹配依据 | 下一步 |
+| --- | --- | --- |
+| [Schonfeld 香港 2027 QR 实习](https://job-boards.greenhouse.io/schonfeld/jobs/8238448) | 硕士/博士在读、3–6 个月；表单明确接受 2028 上半年毕业 | 待投递授权；当前博士阶段无单独 GPA，不能把本科 3.7/4.0 冒充为博士 GPA |
+| [Schonfeld 纽约 2027 博士 QR 实习](https://job-boards.greenhouse.io/schonfeld/jobs/8172074) | 博士在读、10 周；预计 2028-07 毕业 | 待投递授权及美国工作许可/签证信息 |
+| [WorldQuant 北京/上海 QR 实习](https://job-boards.greenhouse.io/worldquant/jobs/4084570006) | 本硕博在读、2027 年底或 2028 年毕业，C++/Python/Linux | 待投递授权及 WorldQuant University 经历确认 |
+| [WorldQuant 北京/上海 Data Science 实习](https://job-boards.greenhouse.io/worldquant/jobs/4069460006) | 硕博在读，机器学习与 LLM 研究加分 | 待投递授权及 WorldQuant University 经历确认 |
+| [Tower 伦敦 6 个月执行研究实习](https://www.tower-research.com/open-positions/?gh_jid=8113986) | 在读博士、可灵活开始；Level-2 行情和研究平台经历匹配 | 待投递授权及英国签证、本人和近亲属公职/国企任职问题确认 |
+| [Tower 美国 2027 QD 暑期实习](https://www.tower-research.com/open-positions/?gh_jid=8044334) | 接受博士，C++/Python/Linux 与低延迟系统经历匹配 | 待投递授权及美国工作许可信息；官网嵌入表单需再次核查 |
+| [PDT Partners 纽约 2027 博士 QR 暑期实习](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031) | 在读博士，2027–2029 可全职，10 周；研究与编程经历匹配 | 待投递授权；须准备论文排序和具体项目问答 |
+| [宽德机器学习研究员（可实习）](https://www.wizardquant.com/career/machine-learning-researcher)／[量化研究员（可实习）](https://www.wizardquant.com/career/quantitative-researcher) | 官网标注全职/实习；Python、机器学习/因子研究吻合 | 待投递授权；官网可在线申请或按指定主题发邮件 |
+
+Schonfeld 和 WorldQuant 的授权与缺失事实已向用户询问。WorldQuant 提交按钮同时表示接受其隐私政策，需到提交时核对。其他新增岗位先保留为候选，不视为已投递。
+
 **Millennium 2027 Off-Cycle Trading Intern（2026-10-22）**：香港（REQ-31565）申请尝试时，官网提示 “You have reached the application limit for this campus cycle.”；官网 FAQ 规定每轮最多申请两岗，先前已提交的 2026 AI Engineering 香港及上海两岗占用该名额。2027 Trading 香港、上海（REQ-31566）均暂缓，**没有提交**，不计入上述 44 个申请；不再尝试重复申请。
 
 **顽岩／黑翼核查（2026-10-21）**：[顽岩量化研究日常实习生](https://recruit.wanyantech.com/campus/position/7678635765102774578/detail)及[AI 研究员](https://recruit.wanyantech.com/campus/position/7685360841642527022/detail)均在官网显示开放；用户明确本轮不投递顽岩，故不再准备这两岗。此前已提交的顽岩量化开发岗位保留为历史记录。[黑翼官网招聘页](https://blackwingasset.com/index.php?a=lists&c=index&catid=23&m=content)仅列岗位类别，暂未核实 QuantEntry 所列具体股票策略研究实习仍开放，因此不按旧标题直接投递。
