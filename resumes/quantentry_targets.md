@@ -21,6 +21,8 @@
 
 **世纪前沿（2026-10-22）**：「量化研究员（应届/实习）」官网表单已附 QR 中文简历、北京意向及核对后的姓名、电话、邮箱；用户完成滑块后，官网显示「申请成功／已成功提交申请，请静待佳音！」。回执见 `output/application/century_frontier_qr_success_2026-10-22.png`，已计入上述 33／41 个申请。
 
+**Millennium 2027 Off-Cycle Trading Intern（2026-10-22）**：香港（REQ-31565）申请尝试时，官网提示 “You have reached the application limit for this campus cycle.”；官网 FAQ 规定每轮最多申请两岗，先前已提交的 2026 AI Engineering 香港及上海两岗占用该名额。2027 Trading 香港、上海（REQ-31566）均暂缓，**没有提交**，不计入上述 41 个申请；不再尝试重复申请。
+
 **顽岩／黑翼核查（2026-10-21）**：[顽岩量化研究日常实习生](https://recruit.wanyantech.com/campus/position/7678635765102774578/detail)及[AI 研究员](https://recruit.wanyantech.com/campus/position/7685360841642527022/detail)均在官网显示开放；用户明确本轮不投递顽岩，故不再准备这两岗。此前已提交的顽岩量化开发岗位保留为历史记录。[黑翼官网招聘页](https://blackwingasset.com/index.php?a=lists&c=index&catid=23&m=content)仅列岗位类别，暂未核实 QuantEntry 所列具体股票策略研究实习仍开放，因此不按旧标题直接投递。
 
 ## 首轮重点
