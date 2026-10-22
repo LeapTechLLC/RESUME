@@ -1,21 +1,25 @@
 # QuantEntry QD / QR 投递清单
 
-更新：2026-10-21。全量可筛选表见 [quantentry_targets.tsv](quantentry_targets.tsv)：QD 26 条、QR 59 条原始记录，按“公司＋岗位标题”合并 6 条交叉记录后为 **79 个唯一岗位**。岗位标题和学历标记来自 [QuantEntry 页面快照](quantentry_snapshot.json)（页面观察于 2026-10-14；该站标注最近完整核验为 2026-10-07）。官方链接列只填写另行核实过的具体 JD；空白表示还需从 QuantEntry 的“查看 JD”进入官网确认。
+更新：2026-10-22。全量可筛选表见 [quantentry_targets.tsv](quantentry_targets.tsv)：QD 26 条、QR 59 条原始记录，按“公司＋岗位标题”合并 6 条交叉记录后为 **79 个唯一岗位**。岗位标题和学历标记来自 [QuantEntry 页面快照](quantentry_snapshot.json)（页面观察于 2026-10-14；该站标注最近完整核验为 2026-10-07）。官方链接列只填写另行核实过的具体 JD；空白表示还需从 QuantEntry 的“查看 JD”进入官网确认。
 
 候选人时间：**2026-10 起可每周 5 天、连续 6 个月实习；预计 2028-07 可正式全职；地点不限。** 申请表中须按实际情况填写博士在读、毕业年月、实习开始日期和全职入职日期。国内岗位优先用 `qd_zh.pdf` / `qr_zh.pdf`，国际岗位用 `qd_en.pdf` / `qr_en.pdf`；四份 PDF 位于 `../output/pdf/`，提交前从最新 TeX 重建。
 
 | 层级 | 数量 | 处理方式 |
 | --- | ---: | --- |
 | P0 | 1 | 研究/开发经历吻合，且现在值得打开官网核验并投递。 |
-| P1 | 21 | 方向相关，但实习档期、2028 届资格、岗位侧重或官网 JD 仍需核对。`2027` 实习批次不等于只招 2027 届。 |
+| P1 | 17 | 方向相关，但实习档期、2028 届资格、岗位侧重或官网 JD 仍需核对。`2027` 实习批次不等于只招 2027 届。 |
 | P2 | 20 | 学位条件、论文门槛、全职入职时点、官网开放状态或交易岗位匹配度存在明显疑问；先处理 P0/P1。 |
 | P3 | 3 | 标题明确写 `2027 届` 或 `final year 校招`，与 2028-07 预计毕业冲突；仅在官网确认可接受 2028 届时重评。 |
-| 暂缓 | 3 | 九坤每 3 个月最多投 3 岗且名额已用；非凸深圳不在用户选择的北京、上海范围内；用户明确不投顽岩新增岗位。 |
-| 已提交 | 31 | Jane Street 香港 QR、QRT 两岗、Optiver 上海 Performance Researcher、Citadel 亚洲 PhD QR、Citadel Securities 亚洲 PhD QR 与 SWE、九坤三岗、Jump Trading 三岗、灵均六岗、思勰五岗、顽岩量化开发、佳期上海 QR、乾象 QR/QD 两岗、非凸北京与上海 QR 两岗、Point72/Cubist QR。思勰 QR 为用户确认完成且已关闭标签；思勰交易分析师在官网投递记录中处于“初筛”，重试提示重复申请。其余 30 岗均见官网成功页或已申请标记；避免重复提交。 |
+| 暂缓 | 5 | 九坤每 3 个月最多投 3 岗且名额已用；非凸深圳不在用户选择的北京、上海范围内；用户明确不投顽岩新增岗位；佳期校招两次名额已用。 |
+| 已提交 | 33 | Jane Street 香港 QR、QRT 两岗、Optiver 上海 Performance Researcher、Citadel 亚洲 PhD QR、Citadel Securities 亚洲 PhD QR 与 SWE、九坤三岗、Jump Trading 三岗、灵均六岗、思勰五岗、顽岩量化开发、佳期上海 QR 与北京 QD、乾象 QR/QD 两岗、非凸北京与上海 QR 两岗、世纪前沿 QR、Point72/Cubist QR。思勰 QR 为用户确认完成且已关闭标签；思勰交易分析师在官网投递记录中处于“初筛”，重试提示重复申请。其余 32 岗均见官网成功页或已申请标记；避免重复提交。 |
 
-另有 **8 个官网直投岗位**不在 QuantEntry 的 79 岗快照中：Millennium 香港与上海 AI Engineering、DV Trading 香港 QR、Graviton 2027 QR、DRW 新加坡 QR、安贤投资北京 QD、上海 QR 和纽约博士 QR 实习。八岗均已获官网成功回执，因此目前合计 **39 个**已提交或用户确认完成的申请，其中思勰 QR 尚待邮件复核。思勰交易分析师原申请的“最近公司”误填为 VCCFly；重试未覆盖原记录；更正邮件草稿按用户选择暂不发送。
+另有 **8 个官网直投岗位**不在 QuantEntry 的 79 岗快照中：Millennium 香港与上海 AI Engineering、DV Trading 香港 QR、Graviton 2027 QR、DRW 新加坡 QR、安贤投资北京 QD、上海 QR 和纽约博士 QR 实习。八岗均已获官网成功回执，因此目前合计 **41 个**已提交或用户确认完成的申请，其中思勰 QR 尚待邮件复核。思勰交易分析师原申请的“最近公司”误填为 VCCFly；重试未覆盖原记录；更正邮件草稿按用户选择暂不发送。
 
-**非凸科技（2026-10-21）**：用户选择并授权北京、上海两地「策略研究实习生」。两份官网在线表单的最近公司均为卡方科技，VCCFly 明确为个人项目。上海岗用户完成滑块后，官网显示「已成功提交申请」，投递记录显示「申请成功」；北京岗旧表单加载卡住，重开并核对资料后由用户完成滑块，官网显示同样的成功回执。截图分别见 `output/application/ft_shanghai_qr_success_2026-10-21.png`、`output/application/ft_beijing_qr_success_2026-10-21.png`。两岗已计入上述 31／39 个申请。深圳岗未获此次投递授权。
+**非凸科技（2026-10-21）**：用户选择并授权北京、上海两地「策略研究实习生」。两份官网在线表单的最近公司均为卡方科技，VCCFly 明确为个人项目。上海岗用户完成滑块后，官网显示「已成功提交申请」，投递记录显示「申请成功」；北京岗旧表单加载卡住，重开并核对资料后由用户完成滑块，官网显示同样的成功回执。截图分别见 `output/application/ft_shanghai_qr_success_2026-10-21.png`、`output/application/ft_beijing_qr_success_2026-10-21.png`。两岗已计入上述 33／41 个申请。深圳岗未获此次投递授权。
+
+**佳期投资（2026-10-22）**：北京「2027 Tech 量化开发实习生」已上传 QD 中文简历，意向城市与自我评价均按北京 QD 校正，官网显示「感谢你的投递／简历已收到」；回执见 `output/application/jiaqi_beijing_qd_success_2026-10-22.png`。官网提示官网/内推校招最多投两次；先前上海 QR 已使用一次，用户选择以北京 QD 使用最后名额，上海 QD 与北京 QR 暂缓。
+
+**世纪前沿（2026-10-22）**：「量化研究员（应届/实习）」官网表单已附 QR 中文简历、北京意向及核对后的姓名、电话、邮箱；用户完成滑块后，官网显示「申请成功／已成功提交申请，请静待佳音！」。回执见 `output/application/century_frontier_qr_success_2026-10-22.png`，已计入上述 33／41 个申请。
 
 **顽岩／黑翼核查（2026-10-21）**：[顽岩量化研究日常实习生](https://recruit.wanyantech.com/campus/position/7678635765102774578/detail)及[AI 研究员](https://recruit.wanyantech.com/campus/position/7685360841642527022/detail)均在官网显示开放；用户明确本轮不投递顽岩，故不再准备这两岗。此前已提交的顽岩量化开发岗位保留为历史记录。[黑翼官网招聘页](https://blackwingasset.com/index.php?a=lists&c=index&catid=23&m=content)仅列岗位类别，暂未核实 QuantEntry 所列具体股票策略研究实习仍开放，因此不按旧标题直接投递。
 
@@ -42,6 +46,7 @@
 | [灵均投资 — 量化研究实习生（机器学习方向）](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/a02f927c-6bea-4c1d-8dac-16e580bdb3c5) | QR 中 | **未提交**。官网把顶会期刊论文列为明确要求；现有论文为 arXiv 和 Applied Sciences，暂不符合该门槛。 |
 | [衍复投资 — 策略研究员（可实习）](https://yanfu.jobs.feishu.cn/index/position/7631023009179928875/detail) | QR 中 | **未提交（2026-10-21）**。官网接受在校生长期实习；飞书登录安全验证空白，未发验证码、未进入申请表。截图见 `output/application/yanfu_captcha_blank_2026-10-21.png`；待官网恢复后重试。 |
 | [佳期投资 — 2027 Quant 量化研究实习生（上海）](https://careers.jqinvestments.com/campus/position/7615863838331865363/detail) | QR 中 | **已提交（2026-10-21）**。官网明确接受预计 2028 年毕业的博士在读生；附更正后的 QR 中文简历，结构化表单中的博士、本科学籍与两段实习已校正。官网显示“感谢你的投递／简历已收到”；回执截图见 `output/application/jiaqi_shanghai_qr_success_2026-10-21.png`。 |
+| [佳期投资 — 2027 Tech 量化开发实习生（北京）](https://careers.jqinvestments.com/campus/position/7615941562857507114/detail) | QD 中 | **已提交（2026-10-22）**。附 QD 中文简历，北京意向；官网显示「感谢你的投递／简历已收到」。回执见 `output/application/jiaqi_beijing_qd_success_2026-10-22.png`；两次校招名额已用。 |
 | [灵均投资 — 量化开发实习生（C++）](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/d9aebfd6-d039-4fa9-b72a-d75ef199482a) | QD 中 | **已提交（2026-10-17）**。QD 中文简历、北京意向；用户完成滑块后，Moka 官网显示“已成功提交申请！”，回执截图见 `output/application/lingjun_cpp_success_2026-10-17.png`。 |
 | [灵均投资 — 量化交易开发实习生](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/ffeeec1c-0cee-4901-b650-c98b63cf88d2) | QD 中 | **已提交（2026-10-16）**。Moka 官网显示“已成功提交申请！”。 |
 | [九坤投资 — Quant Developer实习生](https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/29cb25c4-c37d-44d1-acff-1d56d5dcfb73) | QD 中 | **已提交**，Moka 显示“已成功提交申请！”；博士在读如实申报。 |
@@ -65,7 +70,7 @@
 | [Jump Trading — Campus C++ Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027860) | QD 英 | **已提交（2026-10-16）**。官网显示“Your application has been successfully received.” |
 | [Jump Trading — Campus Python Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027923) | QD 英 | **已提交（2026-10-16）**。官网显示“Your application has been successfully received.” |
 
-QuantEntry 快照中的已提交状态均写入 TSV；灵均六岗、思勰五岗、佳期上海 QR、乾象两岗、非凸北京与上海两岗及 Point72/Cubist QR 均已记录。八个官网直投岗位仅记录在本文。思勰 QR 仅由用户确认完成，尚待邮件复核。其余岗位在本清单中均为未提交或待官网核验，不能把 QuantEntry 收录等同于当前仍可申请。Optiver 上海 [QR Bachelor/Master 2027](https://prod-www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/quantitative-research-internship-bachelor-or-master-summer-2027-shanghai/)虽接受 2028 毕业，官网限定本科/硕士在读；当前博士在读需先问清资格。
+QuantEntry 快照中的已提交状态均写入 TSV；灵均六岗、思勰五岗、佳期上海 QR 与北京 QD、世纪前沿 QR、乾象两岗、非凸北京与上海两岗及 Point72/Cubist QR 均已记录。八个官网直投岗位仅记录在本文。思勰 QR 仅由用户确认完成，尚待邮件复核。其余岗位在本清单中均为未提交或待官网核验，不能把 QuantEntry 收录等同于当前仍可申请。Optiver 上海 [QR Bachelor/Master 2027](https://prod-www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/shanghai/quantitative-research-internship-bachelor-or-master-summer-2027-shanghai/)虽接受 2028 毕业，官网限定本科/硕士在读；当前博士在读需先问清资格。
 
 ## 灵均与思勰官网核验（2026-10-15）
 

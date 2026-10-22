@@ -1,0 +1,70 @@
+\documentclass[UTF8,a4paper,10pt]{ctexart}
+\usepackage{resume_style}
+\begin{document}
+
+\cvname{杨竣轶}
+\cvtagline{量化研究｜市场微观结构｜时序因子与机器学习}
+\cvcontact{\href{mailto:jerryy959@outlook.com}{jerryy959@outlook.com} \quad|\quad
+  +86 138 8340 9060 \quad|\quad
+  \href{https://github.com/Jerryy959}{github.com/Jerryy959} \quad|\quad
+  \href{https://www.linkedin.com/in/jerryy959/}{LinkedIn}}
+\cvline{\textbf{实习到岗时间：}2026 年 10 月起；预计每周 5 天全勤实习 6 个月。}
+
+\section{教育经历}
+\cventry{中国科学院计算技术研究所｜计算机科学与技术博士在读}{2022--至今}
+2024 年转入博士阶段（硕博连读）；导师：孙凝晖院士。
+\cventry{中国矿业大学（北京）｜信息与计算科学本科}{2018--2022}
+辅修计算机科学与技术；GPA 3.7/4.0，专业排名 2/110。
+
+\section{量化研究经历}
+\cventry{灵均投资｜量化研发工程师，北京}{2024.02--2024.06}
+\begin{itemize}
+  \item 基于 TSFresh 从行情与财务数据提取 100 余个时序特征，使用相关性和信息系数（IC）筛选候选因子。
+  \item 研究 A 股涨停委托队列，根据逐笔委托与逐笔成交建模队列深度和订单优先级，支持执行逻辑设计。
+  \item 参与 C++ 接入 FPGA Level-2 行情及 Kafka/Redis 分发，构建可实时订阅和回放的研究数据链路。
+\end{itemize}
+
+\cventry{卡方科技｜量化实习生，上海}{2026.01--2026.04}
+\begin{itemize}
+  \item 参与高频期货策略与执行基础设施探索；研究 CNN 对黄金期货的预测方法及基于贝叶斯先验的验证思路。
+  \item 设计无锁 DPDK 内存池研究项目 TurboMem，重点分析透明大页与 NUMA 局部性，形成 \href{https://arxiv.org/abs/2603.18690}{arXiv 论文}。
+\end{itemize}
+
+\section{独立研究与产品}
+\cventry{Polymarket｜BTC 五分钟预测市场做市}{2025--2026}
+\begin{itemize}
+  \item 使用 C++ 构建实时订单簿，研究订单流失衡（OFI）和 BTC 现货价格信号，用于有方向的双边挂单。
+  \item 探索以 XGBoost 识别逆向选择风险，并在实盘原型中评估成交、滑点和执行约束。
+\end{itemize}
+
+\cventry{北极星｜美股因子研究与回测平台}{2025--2026}
+\begin{itemize}
+  \item 搭建与 IBKR 持仓连接的研究工具，支持因子分析、回测和组合复盘；利用 AI 从研报与新闻中提取候选信号。
+  \item 研究 TWAP/VWAP 的市场冲击和选择风险，并根据实际持仓生成调仓建议。
+\end{itemize}
+
+\cventry{A 股分钟成交量频谱因子复现}{独立项目}
+\begin{itemize}
+  \item 复现研报中的频谱因子，构建 FFT 特征计算、分钟数据质量检查、历史时点股票池过滤、Rank IC/十分组评估和次日开盘模拟执行。
+  \item 完成 546 只 A 股分钟数据的覆盖审计与下载，将小样本真实数据试跑和长期绩效验证明确区分。
+\end{itemize}
+
+\cventry{BTCUSDT 本地因子研究与回测平台}{独立项目}
+\begin{itemize}
+  \item 构建 Python 因子插件、训练/样本外 IC/ICIR 诊断、含交易成本的分钟线回测和影子成交回放，并记录数据与成交模型的适用边界。
+\end{itemize}
+
+\cventry{VCCFly｜个人 AI/Web3 产品项目}{2026}
+\begin{itemize}
+  \item 调研 Agent 支付运营需求，使用 Codex 开发部署\href{https://vccfly.com}{Web3 数字服务平台}，贯通库存、下单、稳定币支付、交付和客服。
+  \item 制作 11 页、附来源的市场与合作伙伴汇报材料，将市场规模、商业模式和技术路线整理成可展示的产品方案。
+\end{itemize}
+
+\section{AI 工程、论文与技能}
+\cvline{\textbf{微软 Azure AI Platform（2024）：}基于 Azure Copilot API 开发 VS Code Agent，用于 .NET 到 Python 的 SDK 测试代码翻译；实现 Prompt、代码上下文和结构化输出。}
+\cvline{\textbf{微软 PromptFlow（2023）：}参与 React/TypeScript 多 Agent 工作流产品开发与数据流问题排查。}
+\cvline{\textbf{论文：}J. Yang，\href{https://arxiv.org/abs/2603.18690}{TurboMem}，arXiv，2026；K. Liu、Y. Zheng、\textbf{J. Yang} 等，\href{https://doi.org/10.3390/app112411951}{基于图卷积网络的自然场景交警手势识别}，\textit{Applied Sciences}，2021。}
+\cvline{\textbf{数学竞赛：}全国大学生数学竞赛（数学类甲组）北京市一等奖；全国高中数学联赛二等奖。}
+\cvline{\textbf{技术：}Python、C++、TSFresh、XGBoost、PyTorch、Pandas/NumPy、因子筛选与回测、Level-2 订单簿、IBKR、Kafka、Redis、SQL、Linux。}
+
+\end{document}

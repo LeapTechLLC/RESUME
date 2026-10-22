@@ -31,11 +31,11 @@ P2	学历不符	QD	Millennium	2027 Quantitative Developer Intern, Hong Kong，�
 P2	学历不符	QR	Millennium	2027 Quantitative Researcher Intern, Hong Kong，香港	本科	官网要求当前本科或硕士在读；博士在读不符，除非招聘方确认例外	qr_en.pdf	https://campusjobs.mlp.com/careers/job/755957778835	未提交（官网学历条件不符；2026-10-16核验）	不按本科/硕士在读申报；如有意先向招聘方确认博士资格	QR54
 已提交	高度匹配	QR	QRT	2027 – Internship or Graduate, Quantitative Research and Trading ，香港 / 新加坡 / 上海 / 北京	本科	2027批次；预计2028-07毕业，拟2027-01起实习6个月	qr_en.pdf	https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002	已提交（2026-10-15；官网显示Your application has been received）	邮件验证码通过；避免重复提交	QR59
 已提交	高度匹配	QD	QRT	2027 – Internship or Graduate, Software Engineer and Quantitative Developer，香港 / 新加坡	本科	博士在读；预计2028-07毕业，拟2027-01起实习6个月	qd_en.pdf	https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002	已提交（2026-10-16；邮箱验证通过；官网显示Your application has been received）	QD英文简历已提交；等待确认邮件，避免重复投递	QD26
-P1	高度匹配	QR	世纪前沿	量化研究员Quantitative Researcher（应届/实习），深圳 / 上海 / 北京	硕士	应届/实习双路径；核对2028毕业资格	qr_zh.pdf		未提交/待官网核验	从QuantEntry查看JD并核对官网	QR31
+已提交	高度匹配	QR	世纪前沿	量化研究员Quantitative Researcher（应届/实习），深圳 / 上海 / 北京	硕士	官网要求硕士以上；博士在读及Python/C++和数学竞赛匹配	qr_zh.pdf	https://app.mokahr.com/campus_apply/centuryfrontier/24842#/job/7fdca733-f830-4f90-b37b-86b6aa163857	已提交（2026-10-22；用户完成滑块；官网显示申请成功／已成功提交申请）	回执 output/application/century_frontier_qr_success_2026-10-22.png；避免重复投递	QR31
 已提交	高度匹配	QR	佳期投资	2027【Quant实习岗】量化研究实习生 - 上海，上海	本科	官网明确预计2028年毕业的本硕博在读生可申请；开始与时长未注明	qr_zh.pdf	https://careers.jqinvestments.com/campus/position/7615863838331865363/detail	已提交（2026-10-21；官网显示感谢你的投递／简历已收到）	已更正博士与本科日期、补充灵均及卡方实习；回执 output/application/jiaqi_shanghai_qr_success_2026-10-21.png；避免重复投递	QR01
-P1	高度匹配	QR	佳期投资	2027【Quant实习岗】量化研究实习生 - 北京，北京	本科	2027批次/夏季；2028届资格与开始日期待核	qr_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QR02
-P1	高度匹配	QD	佳期投资	2027【Tech实习岗】量化开发实习生 - 上海，上海	本科	2027批次/夏季；2028届资格与开始日期待核	qd_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QD02
-P1	高度匹配	QD	佳期投资	2027【Tech实习岗】量化开发实习生 - 北京，北京	本科	2027批次/夏季；2028届资格与开始日期待核	qd_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QD01
+暂缓	高度匹配	QR	佳期投资	2027【Quant实习岗】量化研究实习生 - 北京，北京	本科	官网/内推校招最多投2次；已投上海QR及北京QD	qr_zh.pdf		暂缓（佳期校招2次名额已用完）	避免重复投递，除非官网后续允许新的申请批次	QR02
+暂缓	高度匹配	QD	佳期投资	2027【Tech实习岗】量化开发实习生 - 上海，上海	本科	官网/内推校招最多投2次；用户选择北京QD使用最后名额	qd_zh.pdf	https://careers.jqinvestments.com/campus/position/7615941265201580294/detail	暂缓（佳期校招2次名额已用完）	用户选择北京QD；不提交上海QD	QD02
+已提交	高度匹配	QD	佳期投资	2027【Tech实习岗】量化开发实习生 - 北京，北京	本科	官网接受本硕博；用户选择北京使用最后1次校招名额	qd_zh.pdf	https://careers.jqinvestments.com/campus/position/7615941562857507114/detail	已提交（2026-10-22；官网显示感谢你的投递／简历已收到）	回执 output/application/jiaqi_beijing_qd_success_2026-10-22.png；避免重复投递	QD01
 P1	高度匹配	QR	微观博易	量化策略实习生 Quant Researcher - 上海（2027量化夏令营），上海	本科	2027批次/夏季；2028届资格与开始日期待核	qr_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QR39
 P1	高度匹配	QR	微观博易	量化策略实习生 Quant Researcher - 北京（2027量化夏令营），北京	本科	2027批次/夏季；2028届资格与开始日期待核	qr_zh.pdf		未提交/待官网核验	核对2028届资格与档期	QR38
 已提交	高度匹配	QD	Jump	Campus C++ Software Engineer (Intern)，香港 / 上海	本科	官网未写毕业届别；要求有兴趣毕业后在亚太办公室全职工作	qd_en.pdf	https://www.jumptrading.com/hr/job?gh_jid=8027860	已提交（2026-10-16；官网显示Your application has been successfully received）	QD英文简历已提交；等待确认邮件，避免重复投递	QD23
