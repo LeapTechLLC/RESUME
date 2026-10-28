@@ -1,6 +1,6 @@
 # QuantEntry QD / QR 投递清单
 
-更新：2026-10-27。全量可筛选表见 [quantentry_targets.tsv](quantentry_targets.tsv)：QD 26 条、QR 59 条原始记录，按“公司＋岗位标题”合并 6 条交叉记录后为 **79 个唯一岗位**。岗位标题和学历标记来自 [QuantEntry 页面快照](quantentry_snapshot.json)（页面观察于 2026-10-14；该站标注最近完整核验为 2026-10-07）。官方链接列只填写另行核实过的具体 JD；空白表示还需从 QuantEntry 的“查看 JD”进入官网确认。
+更新：2026-10-28。全量可筛选表见 [quantentry_targets.tsv](quantentry_targets.tsv)：QD 26 条、QR 59 条原始记录，按“公司＋岗位标题”合并 6 条交叉记录后为 **79 个唯一岗位**。岗位标题和学历标记来自 [QuantEntry 页面快照](quantentry_snapshot.json)（页面观察于 2026-10-14；该站标注最近完整核验为 2026-10-07）。官方链接列只填写另行核实过的具体 JD；空白表示还需从 QuantEntry 的“查看 JD”进入官网确认。
 
 候选人时间：**2026-10 起可每周 5 天、连续 6 个月实习；预计 2028-07 可正式全职；地点不限。** 申请表中须按实际情况填写博士在读、毕业年月、实习开始日期和全职入职日期。LinkedIn：[jerryy959](https://www.linkedin.com/in/jerryy959/)；四份 PDF 页眉均已含此可点击链接。国内岗位优先用 `qd_zh.pdf` / `qr_zh.pdf`，国际岗位用 `qd_en.pdf` / `qr_en.pdf`；四份 PDF 位于 `../output/pdf/`，提交前从最新 TeX 重建。
 
@@ -13,7 +13,7 @@
 | 暂缓 | 8 | 九坤每 3 个月最多投 3 岗且名额已用；非凸深圳不在用户选择的北京、上海范围内；用户明确不投顽岩新增岗位；佳期校招两次名额已用；微观博易 6 个月 1 岗名额已用于 QD，其他 3 岗暂缓。 |
 | 已提交 | 34 | Jane Street 香港 QR、QRT 两岗、Optiver 上海 Performance Researcher、Citadel 亚洲 PhD QR、Citadel Securities 亚洲 PhD QR 与 SWE、九坤三岗、Jump Trading 三岗、灵均六岗、思勰五岗、顽岩量化开发、佳期上海 QR 与北京 QD、乾象 QR/QD 两岗、非凸北京与上海 QR 两岗、世纪前沿 QR、洛书长期 QR、Point72/Cubist QR。思勰 QR 为用户确认完成且已关闭标签；思勰交易分析师在官网投递记录中处于“初筛”，重试提示重复申请。其余 33 岗均见官网成功页或已申请标记；避免重复提交。 |
 
-另有 **26 个官网直投岗位**不在 QuantEntry 的 79 岗快照中：Millennium 香港与上海 AI Engineering、DV Trading 香港 QR、Graviton 2027 QR 与博士 QR、DRW 新加坡 QR、安贤投资北京 QD、上海 QR 和纽约博士 QR 实习、微观博易 QD 机器学习系统方向、Trexquant 北京 2027 QR、Schonfeld 香港通用 QR、香港 Index Rebalancing QR 与纽约博士 QR、WorldQuant QR 与 Data Science、Xantium 2027 QR 与 QD、IMC 香港 2027 QR、PDT Partners 纽约 2027 软件工程实习与博士 QR 实习、Tower 亚洲博士 QR 与伦敦执行研究实习、Virtu 纽约博士 QR，以及宽德量化研究员与机器学习研究员。Trexquant 有 Workable 确认邮件，其余 25 岗有官网成功回执，因此目前合计 **60 个**已提交或用户确认完成的申请，其中思勰 QR 尚待邮件复核。思勰交易分析师原申请的“最近公司”误填为 VCCFly；重试未覆盖原记录；更正邮件草稿按用户选择暂不发送。
+另有 **27 个官网直投岗位**不在 QuantEntry 的 79 岗快照中：Millennium 香港与上海 AI Engineering、DV Trading 香港 QR、Graviton 2027 QR 与博士 QR、DRW 新加坡 QR、安贤投资北京 QD、上海 QR 和纽约博士 QR 实习、微观博易 QD 机器学习系统方向、Trexquant 北京 2027 QR、Schonfeld 香港通用 QR、香港 Index Rebalancing QR 与纽约博士 QR、WorldQuant QR 与 Data Science、Xantium 2027 QR 与 QD、IMC 香港 2027 QR、PDT Partners 纽约 2027 软件工程实习与博士 QR 实习、Tower 亚洲博士 QR、伦敦执行研究与美国 QD 实习、Virtu 纽约博士 QR，以及宽德量化研究员与机器学习研究员。Trexquant 有 Workable 确认邮件，其余 26 岗有官网成功回执，因此目前合计 **61 个**已提交或用户确认完成的申请，其中思勰 QR 尚待邮件复核。思勰交易分析师原申请的“最近公司”误填为 VCCFly；重试未覆盖原记录；更正邮件草稿按用户选择暂不发送。
 
 **待办：Jump Trading C++ Codility 测评。** 邀请邮件于 2026-10-21 20:56 收到，称链接 7 天有效；请以邮件中的准确截止时间为准，由候选人独立完成。测评禁止使用 AI 工具。此项是已投申请的后续流程，不增加已投岗位数。
 
@@ -40,7 +40,7 @@
 | [WorldQuant 北京/上海 Data Science 实习](https://job-boards.greenhouse.io/worldquant/jobs/4069460006) | 硕博在读，机器学习与 LLM 研究加分 | **已提交（2026-10-23）**。QR 英文简历；相同的学校、毕业时间与工作许可回答。官网成功回执：`output/application/worldquant_ds_success_2026-10-23.png`。 |
 | [Tower 亚洲 PhD Quantitative Research Intern](https://www.tower-research.com/open-positions/?gh_jid=8168634) | 新加坡、香港、上海、悉尼；博士、Python/C++、市场微观结构匹配 | **已提交（2026-10-27）**。附 QR 英文 PDF，填写博士学籍、四地意向和签证回答。用户在 Chrome 完成安全验证后，官网显示「Thank you for applying」；回执：`output/application/tower_asia_qr_success_2026-10-27.png`。 |
 | [Tower 伦敦 6 个月执行研究实习](https://www.tower-research.com/open-positions/?gh_jid=8113986) | 在读博士、可灵活开始；Level-2 行情和研究平台经历匹配 | **已提交（2026-10-27）**。附 QR 英文 PDF，填写英国签证需求、实习档期及本人/近亲属任职回答。用户在 Chrome 完成安全验证后，官网显示「Thank you for applying」；回执：`output/application/tower_london_execution_success_2026-10-27.png`。 |
-| [Tower 美国 2027 QD 暑期实习](https://www.tower-research.com/open-positions/?gh_jid=8044334) | 接受博士，C++/Python/Linux 与低延迟系统经历匹配 | 待投递授权及美国工作许可信息；官网嵌入表单需再次核查 |
+| [Tower 美国 2027 QD 暑期实习](https://www.tower-research.com/open-positions/?gh_jid=8044334) | 接受博士，C++/Python/Linux 与低延迟系统经历匹配 | **已提交（2026-10-28）**。QD 英文简历；美国目前无工作许可、将来需签证担保。邮箱验证后官网显示「Thank you for applying」；回执：`output/application/tower_us_qd_success_2026-10-28.png`。 |
 | [PDT Partners 纽约 2027 博士 QR 暑期实习](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031) | 在读博士，2027–2029 可全职，10 周；研究与编程经历匹配 | **已提交（2026-10-27）**。附 QR 英文 PDF，填写论文排序、研究/编程/模型项目、学籍、美国签证和搬迁意愿。用户在 Chrome 完成安全验证后，官网显示「Thank you for applying / Your application has been received」；回执：`output/application/pdt_phd_qr_success_2026-10-27.png`。 |
 | [宽德量化研究员（可实习）](https://www.wizardquant.com/career/quantitative-researcher) | 官网标注全职/实习；Python 与因子研究经历匹配 | **已提交（2026-10-25）**。官网成功回执：`output/application/wizardquant_qr_success_2026-10-25.png`；不在 QuantEntry 79 岗快照中。 |
 | [宽德机器学习研究员（可实习）](https://www.wizardquant.com/career/machine-learning-researcher) | 官网标注全职/实习；机器学习研究与 AI 工程经历匹配 | **已提交（2026-10-25）**。官网成功回执：`output/application/wizardquant_ml_success_2026-10-25.png`；不在 QuantEntry 79 岗快照中。 |
@@ -52,9 +52,11 @@
 | [Virtu 纽约 2027 博士 QR 实习](https://job-boards.greenhouse.io/virtu/jobs/8624424002) | 博士在读，2027 夏季 10 周；用户选择使用该雇主唯一实习申请名额 | **已提交（2026-10-27）**。QR 英文简历；美国目前无工作许可、将来需签证担保。官网显示「Thank you for applying!」；回执：`output/application/virtu_ny_phd_qr_success_2026-10-27.png`。 |
 | [Marshall Wace 伦敦 2027 QR 实习](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002) | 接受 2028 毕业硕博，2027-06-28 至 09-03；可提供签证担保 | **未提交**。表单强制要求填写独立硕士学位成绩；候选人为硕博连读，尚无独立硕士学位或成绩，不能编造该项。 |
 
-Schonfeld 三岗、Graviton 博士 QR、Virtu 纽约博士 QR、WorldQuant 两岗、Xantium 两岗、IMC 香港 QR、PDT 纽约 SWE 与博士 QR、Tower 亚洲和伦敦两岗、宽德两岗均已获用户授权并核对官网回执，计入上述 60 份。其他新增岗位保留为候选，不视为已投递。Citadel Securities 亚洲 ML Researcher 博士实习虽开放，用户表示曾被该公司拒绝并决定本轮不投。
+Schonfeld 三岗、Graviton 博士 QR、Virtu 纽约博士 QR、WorldQuant 两岗、Xantium 两岗、IMC 香港 QR、PDT 纽约 SWE 与博士 QR、Tower 三岗、宽德两岗均已获用户授权并核对官网回执，计入上述 61 份。其他新增岗位保留为候选，不视为已投递。Citadel Securities 亚洲 ML Researcher 博士实习虽开放，用户表示曾被该公司拒绝并决定本轮不投。
 
-**Millennium 2027 Off-Cycle Trading Intern（2026-10-22）**：香港（REQ-31565）申请尝试时，官网提示 “You have reached the application limit for this campus cycle.”；官网 FAQ 规定每轮最多申请两岗，先前已提交的 2026 AI Engineering 香港及上海两岗占用该名额。2027 Trading 香港、上海（REQ-31566）均暂缓，**没有提交**，不计入上述 60 个申请；不再尝试重复申请。
+**2026-10-28 待重新打开的已授权岗位**：[HRT 2027 博士 Algorithm Development 实习](https://www.hudsonrivertrading.com/hrt-job/algorithm-development-quant-research-trading-phd-internship-summer-2027/)官网及其 Greenhouse 转向页停在 Cloudflare「Performing security verification」，用户确认无可操作控件，未进入表单、未提交；[SIG 香港 2027 博士 QR 实习](https://careers.sig.com/predictions/jobs/11083?lang=en-us)的 iCIMS 登录页只显示空白内容框，重载无效，未上传简历、未提交。两岗均不计入上述 61 份，待官网恢复正常后重试。
+
+**Millennium 2027 Off-Cycle Trading Intern（2026-10-22）**：香港（REQ-31565）申请尝试时，官网提示 “You have reached the application limit for this campus cycle.”；官网 FAQ 规定每轮最多申请两岗，先前已提交的 2026 AI Engineering 香港及上海两岗占用该名额。2027 Trading 香港、上海（REQ-31566）均暂缓，**没有提交**，不计入上述 61 个申请；不再尝试重复申请。
 
 **顽岩／黑翼核查（2026-10-21）**：[顽岩量化研究日常实习生](https://recruit.wanyantech.com/campus/position/7678635765102774578/detail)及[AI 研究员](https://recruit.wanyantech.com/campus/position/7685360841642527022/detail)均在官网显示开放；用户明确本轮不投递顽岩，故不再准备这两岗。此前已提交的顽岩量化开发岗位保留为历史记录。[黑翼官网招聘页](https://blackwingasset.com/index.php?a=lists&c=index&catid=23&m=content)仅列岗位类别，暂未核实 QuantEntry 所列具体股票策略研究实习仍开放，因此不按旧标题直接投递。
 
