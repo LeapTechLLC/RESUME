@@ -2,16 +2,16 @@
 \begin{document}
 \header
 \education
-\textbf{Selected coursework:} Mathematical Analysis, Advanced Algebra, Probability, Mathematical Statistics, Numerical Analysis.
+\textbf{Coursework:} Mathematical Analysis, Advanced Algebra, Probability, Mathematical Statistics, Numerical Analysis.
 
 \section{Machine Learning and Research Projects}
 \begin{job}{Bybit BTCUSDT Order Flow Modeling \textbar{} Independent Project}{2026}
   \item Built a \textbf{194-feature} pipeline from order book depth, order flow imbalance and trade timing. Trained \textbf{XGBoost} and a \textbf{PyTorch CNN-GRU} to predict short-horizon price moves.
-  \item Split data by recording session in time order and fit preprocessing on training data only. Compared models with Ridge and zero-change baselines on held-out sessions and tested whether candidate signals could cover trading fees.
+  \item Used chronological session splits and fit preprocessing on training data only. On held-out sessions, compared models with Ridge and zero-change baselines and screened signals against trading fees.
   \item Compared queue-based fill estimates with recorded exchange outcomes, including unfilled orders, to assess where offline fill assumptions break down.
 \end{job}
 \begin{job}{Traffic Gesture Recognition with Graph Convolutional Networks}{2021}
-  \item Contributed software and experimental validation for a spatial-temporal graph convolutional model for skeleton-based gesture recognition. Co-authored the \href{https://doi.org/10.3390/app112411951}{Applied Sciences paper}.
+  \item Contributed software and experimental validation for a spatial-temporal graph convolutional model for skeleton-based gesture recognition.
 \end{job}
 \begin{job}{A-share Intraday Volume Factor \textbar{} Independent Project}{}
   \item Implemented an FFT-based feature and audited minute data for \textbf{546 stocks}. Built point-in-time universe filtering and Rank IC, decile and next-open execution diagnostics; checked the pipeline on a small real-data sample.
@@ -19,15 +19,21 @@
 
 \section{Experience}
 \begin{job}{KaFang Tech \textbar{} Quantitative Intern, Shanghai}{Jan--Apr 2026}
-  \item Explored CNNs for forecasting gold futures. Separately designed a \href{https://arxiv.org/abs/2603.18690}{C++ memory pool for DPDK} using per-core caches and NUMA locality.
+  \item Explored CNNs for forecasting gold futures. Also designed TurboMem, a C++ memory pool for DPDK with per-core caches and NUMA locality.
 \end{job}
 \begin{job}{Microsoft Azure AI Platform \textbar{} Software Engineering Intern, Shanghai}{Jul--Oct 2024}
-  \item Built a VS Code agent for .NET-to-Python SDK test translation using Azure Copilot APIs, code context and structured outputs.
+  \item Built an Azure Copilot VS Code agent for .NET-to-Python SDK test translation with structured output.
 \end{job}
 \begin{job}{Lingjun Investment \textbar{} Quantitative R\&D Engineer, Beijing}{Feb--Jun 2024}
   \item Extracted \textbf{100+ candidate time series features} with TSFresh from market and financial data; screened them using correlation and information coefficient (IC).
   \item Modeled A-share limit-up order queues from tick-by-tick orders and trades; worked on C++ market data ingestion and Kafka/Redis replay.
 \end{job}
+
+\section{Publications}
+\begin{itemize}\raggedright
+  \gcnpublication
+  \turbomempublication
+\end{itemize}
 
 \section{Skills and Honors}
 \textbf{ML and data:} Python, PyTorch, XGBoost, scikit-learn, NumPy, pandas, TSFresh, SQL.\par
