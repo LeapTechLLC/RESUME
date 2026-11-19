@@ -1,0 +1,36 @@
+\input{preamble}
+\begin{document}
+\header
+\education
+
+\section{Experience}
+\begin{job}{KaFang Tech \textbar{} Quantitative Intern, Shanghai}{Jan--Apr 2026}
+  \item Designed \textbf{TurboMem}, a fixed-size C++ memory pool for DPDK that uses per-core caches, batched transfers to a lock-free stack, transparent huge pages and NUMA locality. \href{https://arxiv.org/abs/2603.18690}{arXiv preprint}.
+  \item Worked on kernel bypass with DPDK and Solarflare ef\_vi; used CPU affinity and cache-line-aware layouts for inter-thread communication.
+\end{job}
+\begin{job}{Microsoft Azure AI Platform \textbar{} Software Engineering Intern, Shanghai}{Jul--Oct 2024}
+  \item Built a TypeScript VS Code agent using Azure Copilot APIs to translate selected .NET SDK test code into Python, with structured output and editor integration.
+\end{job}
+\begin{job}{Lingjun Investment \textbar{} Quantitative R\&D Engineer, Beijing}{Feb--Jun 2024}
+  \item Implemented \textbf{C++ ingestion} of A-share Level 2 orders and trades from an FPGA market data feed, with Kafka and Redis for distribution and replay.
+  \item Deployed a Kubernetes cluster with three control-plane nodes and ten workers; automated configuration and operations with Ansible, Shell and Python.
+\end{job}
+
+\section{Selected Projects}
+\begin{job}{Bybit BTCUSDT Spot Market Making \textbar{} Independent Project}{2026}
+  \item Built a \textbf{C++} prototype with WebSocket order book snapshots and deltas, stale-book checks, and order state management for post-only quoting within inventory limits.
+  \item Implemented offline replay of depth updates and trades, and reconciled exchange fills and fees across WebSocket and REST with tests for duplicate fills and restart recovery.
+  \item Exported order flow features from the C++ pipeline for offline PyTorch and XGBoost experiments.
+\end{job}
+\begin{job}{Hvisor \textbar{} Open Source Rust Hypervisor}{Jun 2023--Jan 2024}
+  \item Contributed Rust and AArch64 assembly for early boot, memory layout and exception vectors; adapted and verified boot on ARM boards, including the Xilinx ZCU102.
+\end{job}
+\begin{job}{Rust-CUDA \textbar{} Open Source}{2025}
+  \item Contributed to the Rust-to-CUDA toolchain and received acknowledgment in the \href{https://rust-gpu.github.io/blog/2025/03/18/rust-cuda-update/}{project's release update}.
+\end{job}
+
+\section{Skills and Honors}
+\textbf{Languages:} C++, Python, Rust, TypeScript, SQL, Bash.\par
+\textbf{Systems and ML:} Linux, DPDK, ef\_vi, multithreading, Kafka, Redis, Kubernetes, PyTorch.\par
+\mathhonors
+\end{document}
