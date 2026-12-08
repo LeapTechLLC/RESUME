@@ -1,33 +1,7 @@
-%-----------------------------------------------------------------------------------------------------------------------------------------------%
-%	The MIT License (MIT)
-%
-%	Copyright (c) 2021 Jitin Nair
-%
-%	Permission is hereby granted, free of charge, to any person obtaining a copy
-%	of this software and associated documentation files (the "Software"), to deal
-%	in the Software without restriction, including without limitation the rights
-%	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-%	copies of the Software, and to permit persons to whom the Software is
-%	furnished to do so, subject to the following conditions:
-%	
-%	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-%	IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-%	FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-%	AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-%	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-%	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-%	THE SOFTWARE.
-%	
-%
-%-----------------------------------------------------------------------------------------------------------------------------------------------%
-
-%----------------------------------------------------------------------------------------
-%	DOCUMENT DEFINITION
-%----------------------------------------------------------------------------------------
 
 % article class because we want to fully customize the page and not use a cv template
 \documentclass[a4paper,12pt]{article}
-\usepackage[UTF8]{ctex}
+
 %----------------------------------------------------------------------------------------
 %	FONT
 %----------------------------------------------------------------------------------------
@@ -150,11 +124,12 @@
 % \end{tabularx}
 
 \begin{tabularx}{\linewidth}{@{} C @{}}
-\Huge{杨竣轶} \\[7.5pt]
+\Huge{Junyi Yang} \\[7.5pt]
 \href{https://github.com/Jerryy959}{\raisebox{-0.05\height}\faGithub\ Jerryy959}  \ $|$ \
 \href{mailto:jerryy959@outlook.com}{\raisebox{-0.05\height}\faEnvelope \ jerryy959@outlook.com} \ $|$ \ 
 \href{tel:+86 13883409060}{\raisebox{-0.05\height}\faMobile \ +86 13883409060} \ $|$ \
 \href{https://x.com/Jerryy959}{\raisebox{-0.05\height}\faTwitter \ @Jerryy959} \\
+\href{https://www.linkedin.com/in/jerryy959/}{\raisebox{-0.05\height}\faLinkedin \ Jerry}
 \end{tabularx}
 
 
@@ -162,58 +137,83 @@
 % EXPERIENCE SECTIONS
 %----------------------------------------------------------------------------------------
 
+
 %Interests/ Keywords/ Summary
 
-\section{教育经历}
+\section{Personal Summary}
+
+Ph.D. candidate at the Institute of Computing Technology, Chinese Academy of Sciences, supervised by \textbf{Academician Ninghui Sun}, specializing in \textbf{heterogeneous computing (CPU/GPU), trusted AI systems, and high-performance ML infrastructure}. Experienced in building and optimizing \textbf{GPU-accelerated ML models and scalable learning systems}, with strong foundations in programming, empirical validation, and performance optimization.
+
+I am interested in applying \textbf{machine learning, statistical modelling, and data-driven research} to noisy, fast-moving, real-world problems, and excited to explore how my Ph.D. research experience can translate into quantitative research and trading at Optiver.
+
+\textbf{Target Program:} Optiver 2026 Shanghai PhD QuantFocus
+
+\vspace{+10pt}
+%----------------------------------------------------------------------------------------
+%	EDUCATION
+%----------------------------------------------------------------------------------------
+\section{Education}
 \begin{tabularx}{\linewidth}{@{}l X@{}}	
-2024 -- 2027（预计） & 中国科学院计算技术研究所，\textbf{计算机科学与技术}，博士在读（硕博连读） \\
-             & 导师：\textbf{孙凝晖院士} \\[4pt]
+2024 -- 2027 & Institute of Computing Technology, Chinese Academy of Sciences, \textbf{Computer Science and Technology}, Ph.D. candidate (Master's to Ph.D.) \\
+             & Supervisor: \textbf{Academician Ninghui Sun} \\[4pt]
 
-2022 -- 2024 & 中国科学院计算技术研究所，\textbf{计算机科学与技术}，硕士研究生（后转博士） \\[4pt]
+2022 -- 2024 & Institute of Computing Technology, Chinese Academy of Sciences, \textbf{Computer Science and Technology}, Master's (later transferred to Ph.D.) \\[4pt]
 
-2018 -- 2022 & 中国矿业大学（北京），\textbf{信息与计算科学}（主修）\quad GPA：3.7/4.0，专业排名：2/110 \\
-             & \textbf{计算机科学与技术}（辅修） \\
+2018 -- 2022 & China University of Mining and Technology (Beijing), \textbf{Information and Computational Science} (major) \quad GPA: 3.7/4.0, Major ranking: 2/110 \\
+             & \textbf{Computer Science and Technology} (minor) \\
 \end{tabularx}
 
-\vspace{-20pt}
+
+
 %Experience
-\section{工作经验}
+\section{Work Experience}
 
-
-
-\begin{joblong}{灵均私募投资 — IT部 — 北京 — 量化研发工程师}{\textit{02.2024 - 06.2024}}
-    \item \textbf{负责公司量化基础设施运维与高频行情系统研发，兼顾因子研究与策略实现。}
-    \begin{itemize}
-        % —— 系统与集群运维 —— %
-        \item 使用\textbf{Ansible 与 Airflow}进行量化任务编排与服务器集群维护；梳理部署文档并完成测试。
-        \item 部署 \textbf{Kubernetes 高可用集群}（3 Master + 10 Node），配置 Keepalived 进行负载均衡，并搭建日志、Prometheus 监控与持久化存储组件。
-        \item 编写 \textbf{Shell 与 Python 自动化脚本}，实现服务器巡检、用户行为数据清洗及 Dataset 汇总，提升集群维护效率。
-        \item 设计了Kafka + Redis流式架构用于市场分配和缓存，实现毫秒级延迟（∼1–3ms），支持多策略并发回放和订阅。
-        \item 基于上述实时市场系统，实现了A股盘口击穿策略（打板），构建了队列深度预测和订单优先级逻辑，显著提升了涨停订单的排名，提高了实际交易概率。
-        
-    \end{itemize}
-\end{joblong}
-
-\vspace{-30pt}
-
-\begin{joblong}{微软亚太研发集团 - Azure云 - 上海 - SWE}{\textit{07.2024 - 10.2024}}
-    \item \textbf{简介：}使用Typescript实现的VSCODE插件。
-    \item \textbf{业务：}调用Copilot API，将.Net Azure SDK 代码翻译为Python，并以VSCODE插件的形式展示。
-    \item \textbf{本人工作：}从0基于VSCODE官方API，结合Azure SDK，实现一个AI-Agent。
-    \item \textbf{DEMO:} 最终展示本插件的功能，包括但不限于：
-    \begin{itemize}
-        \item 在Copilot中写入prompt，完成.net测试代码翻译为指定语言Python；
-        \item 右键某代码片段，点击翻译按钮，自动将结果存入粘贴板，在任意位置可粘贴。
-    \end{itemize}
-\end{joblong}
-
-\vspace{-32pt}
-
-\begin{joblong}{微软亚洲工程院 - ProptFlow - 北京 - 前端开发工程师}{\textit{09.2023 - 12.2023}}
-    \item \textbf{简介：}使用Typescript实现的前端SaaS平台和VSCODE插件。
-    \item \textbf{业务：}团队基于React框架，完成多Agent的工作流平台，类似n8n。
-    \item \textbf{本人工作：}利用React调试工具，对项目内的数据传输进行分析，修复缺失的bug；实现部分前端React组件。
+\begin{joblong}{KaFang Tech - Quant Intern - ShangHai}{\textit{01.2026 - 04.2026}}
+    \item Designed and implemented \textbf{TurboMem}, a lock-free C++ memory pool 
+for DPDK with automatic THP merging and NUMA locality enforcement; 
+published findings as arXiv preprint 
+\href{https://arxiv.org/abs/2603.18690}{arXiv:2603.18690} 
+(VTune evaluation ongoing).
+    \item Reduced inter-thread communication latency in a multi-threaded C++ trading system through CPU core affinity binding and cache-line-aligned memory layout, minimizing cache thrashing and false sharing. ($\sim$100 -- 500ns)
+    \item Built high-performance, low-latency network communication frameworks 
+leveraging kernel-bypass technologies, including ef\_vi/Solarflare NICs and 
+DPDK-based packet processing, achieving sub-microsecond I/O latency.
+    \item Developed an LLM-powered Agent system and a VSCode extension supporting
+    offline large-model deployment for air-gapped environments, improving internal
+    developer productivity.
     
+\end{joblong}
+\begin{joblong}{Lingjun Investment --- Quantitative R\&D Engineer --- Beijing}{\textit{02.2024 - 06.2024}}
+    % Market Data Infrastructure
+    \item Connected to \textbf{FPGA market feed} via C++, building a
+    real-time data ingestion module that stably receives full A-share tick-by-tick
+    transaction and order data (Level-2 Tick-by-Tick).
+    \item Designed a \textbf{Kafka-based streaming architecture} for market data
+    distribution and replay, achieving millisecond-level latency ($\sim$10--100ms)
+    with support for multi-strategy concurrent subscription.
+    % Cluster \& DevOps
+    \item Deployed a \textbf{Kubernetes HA cluster} (3 Master + 10 Node) with Keepalived
+    load balancing, Ceph-CSI persistent storage, and centralized logging.
+    \item Automated server inspection, user-behavior data cleaning, and dataset
+    aggregation using \textbf{Ansible} orchestration and Shell/Python scripts,
+    reducing cluster maintenance overhead.
+\end{joblong}
+
+
+\begin{joblong}{Microsoft Asia Pacific R\&D Group --- Azure AI Platform --- SWE}{\textit{07.2024 - 10.2024}}
+    \item Built a \textbf{VSCode AI Agent} on Azure Copilot APIs for automated
+    cross-language (.NET $\to$ Python) SDK translation, covering prompt engineering,
+    structured LLM outputs, context-aware code selection, and multi-step reasoning.
+    \item Delivered the agent as an internal AI productivity tool demonstrated across
+    SDK migration and testing workflows.
+\end{joblong}
+
+\vspace{5pt}
+
+\begin{joblong}{Microsoft --- PromptFlow --- Front-end Engineer}{\textit{09.2023 - 12.2023}}
+    \item Contributed to a \textbf{React/TypeScript} multi-Agent workflow SaaS platform
+    (similar to n8n): diagnosed data-flow bugs with React DevTools and implemented
+    reusable front-end components.
 \end{joblong}
 
 % \begin{joblong}{Designation}{Mar 2019 - Jan 2021}
@@ -227,59 +227,77 @@
 % \end{joblong}
   
 %Projects
-\section{项目经验}
 
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\Large  \textbf{· Rust CUDA (开源项目)} & \hfill \href{https://github.com/Jerryy959/Rust-CUDA}{GitHub 链接} \quad \textit{2025.03 -- 至今} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{\textbf{项目简介：}Rust CUDA 是一个重启后的开源项目，旨在让 Rust 能直接编写并运行 NVIDIA GPU 的 CUDA kernel。项目于 2025 年 3 月发布重大更新，包括更新 Rust 工具链、支持 CUDA 12.x、修复CI等。}  \\
+\section{Publications}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+2026 & \textbf{J. Yang}, [solo]. \\
+     & ``TurboMem: High-Performance Lock-Free Memory Pool with Transparent Huge Page Auto-Merging for DPDK.'' arXiv preprint \href{https://arxiv.org/abs/2603.18690}{arXiv:2603.18690} . \\[8pt]
+
+2021 & K. Liu, Y. Zheng, \textbf{J. Yang}, H. Bao, H. Zeng.
+``Chinese Traffic Police Gesture Recognition Based on Graph Convolutional
+Network in Natural Scene.''
+\textit{Applied Sciences}, 11(24), 11951.
+\textbf{SCI Q2} $|$ \href{https://doi.org/10.3390/app112411951}{DOI} \\
 \end{tabularx}
 
-\textbf{我完成的工作：}
+\section{Project Experience}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\Large  \textbf{· Rust CUDA (Open Source Project)} & \hfill \href{https://github.com/Jerryy959/Rust-CUDA}{GitHub Link} \quad \textit{2025.03 -- Present} \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{\textbf{Project Introduction:} Rust CUDA is a restarted open-source project aimed at enabling Rust to directly write and run CUDA kernels on NVIDIA GPUs. The project released a major update in March 2025, including updating the Rust toolchain, supporting CUDA 12.x, fixing CI, etc.}  \\
+\end{tabularx}
+
+\textbf{My Contributions:}
 \begin{itemize}[label={–}, leftmargin=*, itemsep=0pt, topsep=0pt]
-    \item 参与社区部署流程与实验环境构建，从零起步使项目在容器/宿主机环境中成功运行；
-    \item 优化包与版本管理流程：明确Rust nightly与CUDA Toolkit版本、协调依赖兼容性；
-    \item 搭建并优化 CI／构建流程（涵盖 Windows/Linux、GPU 驱动更新兼容），提升项目可交付性；
-    \item 获得 Rust-CUDA 官方博客致谢提名（“New contributor \textbf{@Jerryy959}”），贡献被社区正式认可，博客链接：\href{https://rust-gpu.github.io/blog/2025/03/18/rust-cuda-update/}{rust-cuda-update}； 
+    \item Participated in community deployment processes and experimental environment construction, starting from zero to enable the project to run successfully in container/host environments;
+    \item Optimized package and version management processes: clarified Rust nightly and CUDA Toolkit versions, coordinated dependency compatibility;
+    \item Received acknowledgment in the Rust-CUDA official blog (“New contributor \textbf{@Jerryy959}”), contributions officially recognized by the community, blog link: \href{https://rust-gpu.github.io/blog/2025/03/18/rust-cuda-update/}{rust-cuda-update}; 
 \end{itemize}
 
 \vspace{10pt}
 
 \begin{tabularx}{\linewidth}{ @{}l r@{} }
 \Large  \textbf{· Hvisor} & \hfill \href{https://github.com/syswonder/hvisor}{Contributor Github Link} \quad \textit{2023.06 -- 2024.01} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{\textbf{项目简介：}Hvisor 是一款用 \textbf{Rust} 实现的 Type-1 Hypervisor，基于 separation kernel 设计，实现硬件资源虚拟化与分区隔离，可在各分区独立运行 RTOS 与 Linux/Android 虚拟机，保障安全性与实时性。} \\
+\multicolumn{2}{@{}X@{}}{\textbf{Project Introduction:} Hvisor is a Type-1 Hypervisor implemented in \textbf{Rust}, based on separation kernel design, achieving hardware resource virtualization and partition isolation, capable of independently running RTOS and Linux/Android virtual machines in each partition, ensuring security and real-time performance.} \\
 \end{tabularx}
 
-\textbf{我完成的工作：}
+\textbf{My Contributions:}
 
 \begin{itemize}[label={–}, leftmargin=*, itemsep=0pt, topsep=0pt]
-    \item 负责 Hvisor 的早期 Boot 阶段开发，包括 \textbf{Rust} 与 AArch64 汇编的启动流程设计、内存布局初始化、异常向量表构建等底层功能实现；
-    \item 将 Hvisor 成功移植至实际硬件平台，完成在 \textbf{ARM Cortex-A} 系列开发板与 \textbf{FPGA ZCU102 SoC}（含自研硬件资源映射）的适配与启动验证；
-    \item 协助完善硬件抽象层（HAL）与设备树配置，使 Hypervisor 能在无\textbf{操作系统}的裸机QEMU环境下完成最小化引导与分区初始化。
-    \item \textbf{个人B站展示FPGA DEMO}: \href{https://www.bilibili.com/video/BV1rfimYvEfd/}{FPGA启动RocketChip芯片}
+    \item Responsible for the early Boot stage development of Hvisor, including \textbf{Rust} and AArch64 assembly startup process design, memory layout initialization, exception vector table construction, and other low-level function implementations;
+    \item Successfully ported Hvisor to actual hardware platforms, completed adaptation and boot verification on \textbf{ARM Cortex-A} series development boards and \textbf{FPGA ZCU102 SoC} (including custom hardware resource mapping);
+    \item Assisted in improving the hardware abstraction layer (HAL) and device tree configuration, enabling the Hypervisor to complete minimal boot and partition initialization in a bare-metal QEMU environment without an \textbf{operating system}.
 \end{itemize}
 
 \vspace{10pt}
 
 \begin{tabularx}{\linewidth}{ @{}l r@{} }
 \Large \textbf{· CrossTEE} & \hfill \textit{Independent Research Project} \quad \textit{2024 -- Present} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{\textbf{项目简介：}CrossTEE 是一个面向 \textbf{CPU / GPU / 异构加速器} 的统一可信执行环境（TEE）框架，旨在跨不同硬件平台建立通用的安全执行抽象。项目正在实验验证阶段，构建了支持 \textbf{跨域安全数据迁移} 与 \textbf{统一 API 层} 的基础原型，解决传统 TEE 难以在异构设备之间迁移数据与验证执行可信度的问题。}
+\multicolumn{2}{@{}X@{}}{
+    \textbf{Overview:} CrossTEE is a unified Trusted Execution Environment (TEE) framework
+    spanning \textbf{CPU / GPU / heterogeneous accelerators}, providing cross-domain secure
+    data migration, a hardware-agnostic API layer, and trusted inference pipelines for
+    LLM workloads.
+} \\
 \end{tabularx}
 
-\textbf{我完成的工作：}
-
-\begin{itemize}[label={–}, leftmargin=*, itemsep=0pt, topsep=0pt]
-    \item 设计 CrossTEE 的整体架构，包括 \textbf{跨 CPU/GPU 的 TEE 抽象层、设备隔离模型、密钥管理与安全通道建立流程}；
-    \item 搭建实验性原型平台，使用 \textbf{AMD SEV / ARM TrustZone / NVIDIA GPU} 等环境完成最小可信执行链路验证；
-    \item 设计 \textbf{跨域安全数据迁移机制}，支持敏感数据在 CPU 与 GPU TEE 间加密传输与完整性验证；
-    \item 构建统一 API 层原型，支持用户在不感知底层硬件差异的前提下调用安全计算服务；
-    \item 项目目前处于 \textbf{experimental validation} 阶段，正在进行实验、撰写技术报告与论文草稿。
+\textbf{Key Contributions:}
+\begin{itemize}[label={--}, leftmargin=*, itemsep=0pt, topsep=0pt]
+    \item Designed overall CrossTEE architecture: cross-hardware TEE abstraction layer,
+    device isolation model, key management, and secure channel establishment.
+    \item Validated minimal trusted execution chains on \textbf{AMD SEV}, \textbf{ARM TrustZone},
+    and \textbf{NVIDIA GPU} environments.
+    \item Implemented a \textbf{cross-domain secure data migration mechanism} with encrypted
+    transmission and integrity verification between CPU and GPU TEEs.
+    \item Built a unified API prototype enabling transparent secure-compute calls across
+    heterogeneous hardware; currently writing technical reports and drafting a paper.
+    \item Designing a \textbf{RISC-V TEE} prototype leveraging PMP-based memory
+isolation within the Linux kernel, extending CrossTEE's trusted execution
+model to RISC-V architecture (in progress).
 \end{itemize}
 
 
 
-%----------------------------------------------------------------------------------------
-%	EDUCATION
-%----------------------------------------------------------------------------------------
 
 
 
@@ -295,33 +313,47 @@
 %----------------------------------------------------------------------------------------
 %	SKILLS
 %----------------------------------------------------------------------------------------
-\section{技能}
+\section{Skills}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-黑客松Hackthon & \normalsize{快速搭建MVP原型系统供测试的能力} \\
-主要编程语言 & \normalsize{Rust, C++, TypeScript, Python, MQL5} \\
-硬件/嵌入式开发 & \normalsize{ARM Cortex-A, FPGA (ZCU102), 汇编语言(AArch64), 硬件抽象层(HAL)设计} \\
-Web3 / 区块链 & \normalsize{Solidity, Move (Starknet / Injective), Ethereum, Aptos, Web3.js, 区块链智能合约开发与支付系统集成} \\
-工具链与框架 & \normalsize{MetaTrader 5 (MT5), Docker, Git/GitHub, Azure, CI/CD, QEMU, Rust-CUDA} \\
-算法与数据处理 & \normalsize{量化交易算法, RSI/ATR/Volume Profile/VWAP分析, 数据清洗与特征工程, Pandas, NumPy} \\
+Languages & \normalsize{Python (primary), C++, Rust, TypeScript}  \\
+Low-Latency / HPC
+    & \normalsize{Kernel-bypass networking (DPDK, ef\_vi, Solarflare), CPU cache optimization
+      (core affinity, cache-line alignment, false-sharing elimination),
+      CUDA kernel optimization, Rust-CUDA} \\
+Systems \& Embedded
+    & \normalsize{ARM Cortex-A, FPGA (ZCU102), AArch64 assembly, HAL design,
+      Type-1 Hypervisor (Hvisor), AMD SEV / ARM TrustZone / NVIDIA TEE} \\
+Machine Learning
+    & \normalsize{\textbf{PyTorch}, TensorFlow/Keras, deep learning model training
+      \& optimization (CNNs, Transformers, GNNs), LLM fine-tuning \& inference,
+      GPU-accelerated training (CUDA)} \\
+AI Infrastructure
+    & \normalsize{LLM serving pipelines, experiment tracking, scalable data engineering,
+      Kubernetes-based ML deployment, LLM agent orchestration} \\
+Quantitative
+    & \normalsize{Real-time market data systems (FPGA feed, Kafka streaming),
+      tick-by-tick data processing, quantitative trading infrastructure} \\
+Toolchains
+    & \normalsize{Docker, Kubernetes, Ansible, Git/GitHub, Azure, CI/CD, QEMU} \\
 \end{tabularx}
 
 
-\section{荣誉}
+\section{Honors}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-竞赛 & \normalsize{全国大学生数学竞赛-北京市一等奖} \\
-荣誉 & \normalsize{北京市优秀毕业生、北京市优秀毕业设计、硕士期间三好学生、三好学生干部} \\
-奖学金 & \normalsize{本科校特等奖学金} \\
-任职 & \normalsize{计算所职业发展协会外联部部长 - 2024学期}
+Competitions & \normalsize{National College Student Mathematics Competition - Beijing First Prize} \\
+Honors & \normalsize{Beijing Outstanding Graduate, Beijing Outstanding Graduation Design, Three Good Students during Master's, Three Good Student Cadres} \\
+Scholarships & \normalsize{Undergraduate School Special Scholarship} \\
+Positions & \normalsize{Minister of External Relations Department, Career Development Association, Institute of Computing - 2024 Semester}
 \end{tabularx}
 
-\section{创业项目}
+\section{Entrepreneurial Projects}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-黑客松 & \normalsize{AptosPay（2025 Aptos Base on \textbf{KunShan}）, DeSci(2025 TinTinLand Base on \textbf{HongKong})} \\
-IOS APP & \normalsize{RepaymentDairy（非大陆用户可用）} \\
-个人 & \normalsize{HIYA - 一个职业招聘与需求对接平台}
+Hackathons & \normalsize{AptosPay (2025 Aptos Based on \textbf{KunShan}), DeSci (2025 TinTinLand Based on \textbf{HongKong})} \\
+IOS APP & \normalsize{RepaymentDairy (available for non-mainland users)} \\
+StartUp & \normalsize{HIYA - A professional recruitment and demand matching platform}
 \end{tabularx}
 
 \vfill
-\center{\footnotesize 最后更新时间: \today}
+\center{\footnotesize Last Updated: \today}
 
 \end{document}
