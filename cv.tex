@@ -166,53 +166,52 @@
 
 \section{教育经历}
 \begin{tabularx}{\linewidth}{@{}l X@{}}	
-2024 -- 2027（预计） & 中国科学院计算技术研究所，\textbf{计算机科学与技术}，博士在读（硕博连读） \\
+2024 -- 2027 & 中国科学院计算技术研究所，\textbf{计算机科学与技术}，博士生 \\
              & 导师：\textbf{孙凝晖院士} \\[4pt]
 
-2022 -- 2024 & 中国科学院计算技术研究所，\textbf{计算机科学与技术}，硕士研究生（后转博士） \\[4pt]
+2022 -- 2024 & 中国科学院计算技术研究所，\textbf{计算机科学与技术}，硕士研究生（已转博） \\[4pt]
 
 2018 -- 2022 & 中国矿业大学（北京），\textbf{信息与计算科学}（主修）\quad GPA：3.7/4.0，专业排名：2/110 \\
              & \textbf{计算机科学与技术}（辅修） \\
 \end{tabularx}
 
-\vspace{-20pt}
+\vspace{-10pt}
+
 %Experience
-\section{工作经验}
+\section{工作经验（按时间排序）}
+
+\begin{joblong}{微软亚太研发集团 - DevDiv Azure云团队 - 上海 - SWE}{\textit{07.2024 - 10.2024}}
+    \item \textbf{简介：}创新营-对Copilot插件的进行功能增强，实现测试代码的自动翻译。
+    \item \textbf{业务：}调用Copilot API后端，实现.Net Azure SDK 代码翻译为TS，并增强到Copilot的Agent中。
+    \item \textbf{工作内容：}0基于VSCODE API接口，结合Azure SDK代码测试，实现Agent，翻译代码可验证。
+    \item \textbf{DEMO:} 包括了如下功能：
+    \begin{itemize}
+        \item 在Copilot chatbot写入prompt，完成.net测试代码翻译为指定语言Python；
+        \item 支持右键代码片段翻译，点击后将结果存入clipboard，在任意位置可粘贴。
+    \end{itemize}
+\end{joblong}
 
 
+
+\vspace{-30pt}
 
 \begin{joblong}{灵均私募投资 — IT部 — 北京 — 量化研发工程师}{\textit{02.2024 - 06.2024}}
     \item \textbf{负责公司量化基础设施运维与高频行情系统研发，兼顾因子研究与策略实现。}
     \begin{itemize}
         % —— 系统与集群运维 —— %
-        \item 使用\textbf{Ansible 与 Airflow}进行量化任务编排与服务器集群维护；梳理部署文档并完成测试。
-        \item 部署 \textbf{Kubernetes 高可用集群}（3 Master + 10 Node），配置 Keepalived 进行负载均衡，并搭建日志、Prometheus 监控与持久化存储组件。
+        \item 使用\textbf{Ansible}进行量化任务编排与服务器集群维护；梳理部署文档并完成测试。
+        \item 部署 \textbf{Kubernetes 高可用集群}（3 Master + 10 Node），配置 Keepalived 进行负载均衡，并搭建elasticsearch日志、kibana看板、监控与ceph持久化存储组件。
         \item 编写 \textbf{Shell 与 Python 自动化脚本}，实现服务器巡检、用户行为数据清洗及 Dataset 汇总，提升集群维护效率。
-        \item 设计了Kafka + Redis流式架构用于市场分配和缓存，实现毫秒级延迟（∼1–3ms），支持多策略并发回放和订阅。
-        \item 基于上述实时市场系统，实现了A股盘口击穿策略（打板），构建了队列深度预测和订单优先级逻辑，显著提升了涨停订单的排名，提高了实际交易概率。
-        
-    \end{itemize}
-\end{joblong}
-
-\vspace{-30pt}
-
-\begin{joblong}{微软亚太研发集团 - Azure云 - 上海 - SWE}{\textit{07.2024 - 10.2024}}
-    \item \textbf{简介：}使用Typescript实现的VSCODE插件。
-    \item \textbf{业务：}调用Copilot API，将.Net Azure SDK 代码翻译为Python，并以VSCODE插件的形式展示。
-    \item \textbf{本人工作：}从0基于VSCODE官方API，结合Azure SDK，实现一个AI-Agent。
-    \item \textbf{DEMO:} 最终展示本插件的功能，包括但不限于：
-    \begin{itemize}
-        \item 在Copilot中写入prompt，完成.net测试代码翻译为指定语言Python；
-        \item 右键某代码片段，点击翻译按钮，自动将结果存入粘贴板，在任意位置可粘贴。
+        \item 设计Kafka流式架构用于市场分配和缓存，实现毫秒级延迟（∼10–100ms），支持多策略并发回放和订阅。
     \end{itemize}
 \end{joblong}
 
 \vspace{-32pt}
 
 \begin{joblong}{微软亚洲工程院 - ProptFlow - 北京 - 前端开发工程师}{\textit{09.2023 - 12.2023}}
-    \item \textbf{简介：}使用Typescript实现的前端SaaS平台和VSCODE插件。
-    \item \textbf{业务：}团队基于React框架，完成多Agent的工作流平台，类似n8n。
-    \item \textbf{本人工作：}利用React调试工具，对项目内的数据传输进行分析，修复缺失的bug；实现部分前端React组件。
+    \item \textbf{简介：}Promtflow是一个AI应用构建平台。
+    \item \textbf{业务：}基于React框架，完成Agent的工作流平台的开发。
+    \item \textbf{本人工作：}利用React调试工具，对项目后端的数据传输进行分析，处理一些bug fix；实现部分前端React组件。
     
 \end{joblong}
 
@@ -245,35 +244,17 @@
 \vspace{10pt}
 
 \begin{tabularx}{\linewidth}{ @{}l r@{} }
-\Large  \textbf{· Hvisor} & \hfill \href{https://github.com/syswonder/hvisor}{Contributor Github Link} \quad \textit{2023.06 -- 2024.01} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{\textbf{项目简介：}Hvisor 是一款用 \textbf{Rust} 实现的 Type-1 Hypervisor，基于 separation kernel 设计，实现硬件资源虚拟化与分区隔离，可在各分区独立运行 RTOS 与 Linux/Android 虚拟机，保障安全性与实时性。} \\
+\Large  \textbf{· 基于注意力机制的手势识别与目标检测} & \hfill  \quad \textit{2025.03 -- 至今} \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{\textbf{项目简介：} 基于时空图卷积增强注意力模块}  \\
 \end{tabularx}
 
 \textbf{我完成的工作：}
-
 \begin{itemize}[label={–}, leftmargin=*, itemsep=0pt, topsep=0pt]
-    \item 负责 Hvisor 的早期 Boot 阶段开发，包括 \textbf{Rust} 与 AArch64 汇编的启动流程设计、内存布局初始化、异常向量表构建等底层功能实现；
-    \item 将 Hvisor 成功移植至实际硬件平台，完成在 \textbf{ARM Cortex-A} 系列开发板与 \textbf{FPGA ZCU102 SoC}（含自研硬件资源映射）的适配与启动验证；
-    \item 协助完善硬件抽象层（HAL）与设备树配置，使 Hypervisor 能在无\textbf{操作系统}的裸机QEMU环境下完成最小化引导与分区初始化。
-    \item \textbf{个人B站展示FPGA DEMO}: \href{https://www.bilibili.com/video/BV1rfimYvEfd/}{FPGA启动RocketChip芯片}
+    \item 开发与增强STGCN，设计注意力模块，提出新的手势之间的连接方式，增强最终的性能。
+    \item 出版物：\href{https://doi.org/10.3390/app112411951}{https://doi.org/10.3390/app112411951}
 \end{itemize}
 
 \vspace{10pt}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\Large \textbf{· CrossTEE} & \hfill \textit{Independent Research Project} \quad \textit{2024 -- Present} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{\textbf{项目简介：}CrossTEE 是一个面向 \textbf{CPU / GPU / 异构加速器} 的统一可信执行环境（TEE）框架，旨在跨不同硬件平台建立通用的安全执行抽象。项目正在实验验证阶段，构建了支持 \textbf{跨域安全数据迁移} 与 \textbf{统一 API 层} 的基础原型，解决传统 TEE 难以在异构设备之间迁移数据与验证执行可信度的问题。}
-\end{tabularx}
-
-\textbf{我完成的工作：}
-
-\begin{itemize}[label={–}, leftmargin=*, itemsep=0pt, topsep=0pt]
-    \item 设计 CrossTEE 的整体架构，包括 \textbf{跨 CPU/GPU 的 TEE 抽象层、设备隔离模型、密钥管理与安全通道建立流程}；
-    \item 搭建实验性原型平台，使用 \textbf{AMD SEV / ARM TrustZone / NVIDIA GPU} 等环境完成最小可信执行链路验证；
-    \item 设计 \textbf{跨域安全数据迁移机制}，支持敏感数据在 CPU 与 GPU TEE 间加密传输与完整性验证；
-    \item 构建统一 API 层原型，支持用户在不感知底层硬件差异的前提下调用安全计算服务；
-    \item 项目目前处于 \textbf{experimental validation} 阶段，正在进行实验、撰写技术报告与论文草稿。
-\end{itemize}
 
 
 
@@ -297,12 +278,10 @@
 %----------------------------------------------------------------------------------------
 \section{技能}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
+LLM & SFT、Lora微调经验，ComfyUI，Transformer理论 \\
 黑客松Hackthon & \normalsize{快速搭建MVP原型系统供测试的能力} \\
-主要编程语言 & \normalsize{Rust, C++, TypeScript, Python, MQL5} \\
+编程语言 & \normalsize{Rust, C++, TypeScript, Python, MQL5} \\
 硬件/嵌入式开发 & \normalsize{ARM Cortex-A, FPGA (ZCU102), 汇编语言(AArch64), 硬件抽象层(HAL)设计} \\
-Web3 / 区块链 & \normalsize{Solidity, Move (Starknet / Injective), Ethereum, Aptos, Web3.js, 区块链智能合约开发与支付系统集成} \\
-工具链与框架 & \normalsize{MetaTrader 5 (MT5), Docker, Git/GitHub, Azure, CI/CD, QEMU, Rust-CUDA} \\
-算法与数据处理 & \normalsize{量化交易算法, RSI/ATR/Volume Profile/VWAP分析, 数据清洗与特征工程, Pandas, NumPy} \\
 \end{tabularx}
 
 
@@ -314,12 +293,12 @@ Web3 / 区块链 & \normalsize{Solidity, Move (Starknet / Injective), Ethereum, 
 任职 & \normalsize{计算所职业发展协会外联部部长 - 2024学期}
 \end{tabularx}
 
-\section{创业项目}
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-黑客松 & \normalsize{AptosPay（2025 Aptos Base on \textbf{KunShan}）, DeSci(2025 TinTinLand Base on \textbf{HongKong})} \\
-IOS APP & \normalsize{RepaymentDairy（非大陆用户可用）} \\
-个人 & \normalsize{HIYA - 一个职业招聘与需求对接平台}
-\end{tabularx}
+% \section{创业项目}
+% \begin{tabularx}{\linewidth}{@{}l X@{}}
+% 黑客松 & \normalsize{AptosPay（2025 Aptos Base on \textbf{KunShan}）, DeSci(2025 TinTinLand Base on \textbf{HongKong})} \\
+% IOS APP & \normalsize{RepaymentDairy（非大陆用户可用）} \\
+% 个人 & \normalsize{HIYA - 一个职业招聘与需求对接平台}
+% \end{tabularx}
 
 \vfill
 \center{\footnotesize 最后更新时间: \today}
