@@ -1,26 +1,27 @@
 \documentclass[a4paper,10pt]{article}
-\usepackage[margin=0.62in]{geometry}
+\usepackage[margin=0.58in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage[hidelinks]{hyperref}
-\usepackage{xcolor}
 \usepackage{tabularx}
 \usepackage{microtype}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\setlist[itemize]{leftmargin=1.15em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\setlist[itemize]{leftmargin=1.12em,itemsep=1pt,topsep=2pt,parsep=0pt}
 \titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{7pt}{4pt}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
 \newcommand{\entry}[2]{\textbf{#1}\hfill\textit{#2}\\}
 \begin{document}
 \begin{center}
 {\LARGE\textbf{Junyi Yang}}\\[2pt]
-{\normalsize Quantitative Researcher $\mid$ Market Microstructure $\mid$ Time-Series Factors and Applied ML}\\[3pt]
+{\normalsize Quantitative Researcher $\mid$ China Equities and Futures $\mid$ Market Microstructure and Applied ML}\\[3pt]
 \href{mailto:jerryy959@outlook.com}{jerryy959@outlook.com}\quad $|$ \quad +86 138 8340 9060\quad $|$ \quad \href{https://github.com/Jerryy959}{GitHub: Jerryy959}
 \end{center}
+\vspace{-3pt}
+Quantitative research experience across A-share market data, futures, and systematic signal evaluation. Hands-on work spans time-series factor screening, order-book and execution research, and exploratory ML modelling. Research and prototype results are distinguished from strategies with completed long-horizon validation.
 
 \section{Education}
 \entry{Institute of Computing Technology, Chinese Academy of Sciences}{2022--Present}
@@ -31,49 +32,40 @@ B.S. in Information and Computational Science; minor in Computer Science. GPA: 3
 \section{Quantitative Research Experience}
 \entry{Lingjun Investment $|$ Quantitative R\&D Engineer, Beijing}{Feb--Jun 2024}
 \begin{itemize}
-\item Used TSFresh to extract 100+ time-series features from market and financial data; screened candidate factors using correlation and information coefficient (IC).
+\item Extracted 100+ time-series features from market and financial data with TSFresh; screened candidate factors using correlation and information coefficient (IC).
 \item Studied A-share limit-up order queues, modelling queue depth and order priority from tick-by-tick orders and trades to inform execution logic.
-\item Worked with C++ ingestion of FPGA-sourced Level-2 market data and Kafka/Redis distribution, providing research-ready real-time and replayed data.
+\item Worked with C++ ingestion of FPGA-sourced Level-2 data and Kafka/Redis distribution, supporting real-time research and data replay.
 \end{itemize}
 \entry{KaFang Tech $|$ Quantitative Intern, Shanghai}{Jan--Apr 2026}
 \begin{itemize}
-\item Explored high-frequency futures strategies and execution infrastructure; investigated a CNN approach to gold-futures forecasting and Bayesian-prior-based validation.
+\item Explored high-frequency futures strategies and execution infrastructure; investigated CNN-based gold-futures forecasting and Bayesian-prior-based validation.
 \item Designed TurboMem, a lock-free DPDK memory-pool research project focused on huge pages and NUMA locality; published an arXiv preprint.
 \end{itemize}
 
-\section{Independent Research and Products}
+\section{Selected Independent Research}
+\entry{A-share minute-volume spectral factor replication}{Independent project}
+\begin{itemize}
+\item Reproduced a published factor using FFT-based features, minute-data quality checks, point-in-time universe filtering, Rank IC and decile evaluation, and next-open shadow execution.
+\item Audited minute-data coverage for 546 A-share stocks and ran a small real-data smoke test; long-horizon validation remains pending.
+\end{itemize}
 \entry{Polymarket $|$ BTC 5-minute prediction-market making}{2025--2026}
 \begin{itemize}
 \item Built a C++ real-time order-book pipeline; researched order-flow imbalance (OFI) and BTC spot-price signals for directional two-sided quotes.
 \item Explored XGBoost classification of adverse-selection risk and evaluated fill/slippage constraints in a live trading prototype.
 \end{itemize}
+\entry{BTCUSDT factor and backtesting platform}{Independent project}
+Built Python factor plug-ins, train/out-of-sample IC/ICIR diagnostics, cost-aware minute-bar backtests and shadow trade replay; documented data and fill-model limits.
 \entry{Polaris $|$ US-equity research and backtesting platform}{2025--2026}
-\begin{itemize}
-\item Built an IBKR-connected research tool for factor analysis, backtests and portfolio review; extracted candidate signals from research reports and news with AI support.
-\item Studied TWAP/VWAP execution trade-offs, including market impact and selection risk, and generated portfolio-adjustment suggestions from live positions.
-\end{itemize}
-\entry{A-share minute-volume spectral factor replication}{Independent project}
-\begin{itemize}
-\item Reproduced a published factor with FFT-based feature calculation, minute-data quality checks, point-in-time universe filtering, Rank IC and decile evaluation, and next-open shadow execution.
-\item Audited and downloaded minute-data coverage for 546 A-share stocks; completed a small real-data smoke test. Long-horizon validation remains pending.
-\end{itemize}
-\entry{BTCUSDT local factor/backtest research platform}{Independent project}
-\begin{itemize}
-\item Built Python factor plug-ins, train/out-of-sample IC/ICIR diagnostics, cost-aware minute-bar backtests and shadow trade replay; documented data and fill-model limitations.
-\end{itemize}
+Built an IBKR-connected research tool for factor analysis, backtests and portfolio review; explored signals from research reports and news with AI support and studied TWAP/VWAP trade-offs.
 
-\section{Additional AI Engineering Experience}
+\section{Additional Engineering and Publications}
 \entry{Microsoft Azure AI Platform}{2024}
-Built a VS Code Agent using Azure Copilot APIs for .NET-to-Python SDK test-code translation, combining prompting, code context and structured output.
-\entry{Microsoft PromptFlow}{2023}
-Contributed React/TypeScript components and debugged data flow in a multi-Agent workflow product.
-
-\section{Selected Publication}
+Built a VS Code Agent using Azure Copilot APIs for .NET-to-Python SDK test-code translation, combining prompting, code context and structured output. Previously contributed React/TypeScript components to Microsoft PromptFlow (2023).
 \begin{itemize}
 \item J. Yang, ``TurboMem: High-Performance Lock-Free Memory Pool with Transparent Huge Page Auto-Merging for DPDK,'' arXiv preprint, 2026. \href{https://arxiv.org/abs/2603.18690}{arXiv:2603.18690}.
-\item K. Liu, Y. Zheng, J. Yang et al., ``Chinese Traffic Police Gesture Recognition Based on Graph Convolutional Network in Natural Scene,'' \textit{Applied Sciences}, 11(24), 11951, 2021. \href{https://doi.org/10.3390/app112411951}{DOI: 10.3390/app112411951}.
+\item K. Liu, Y. Zheng, J. Yang et al., ``Chinese Traffic Police Gesture Recognition Based on Graph Convolutional Network in Natural Scene,'' \textit{Applied Sciences}, 11(24), 11951, 2021. \href{https://doi.org/10.3390/app112411951}{DOI}.
 \end{itemize}
 
 \section{Technical Skills}
-Python, C++, TSFresh, XGBoost, PyTorch, Pandas/NumPy, factor screening and backtesting, Level-2 order-book data, IBKR, Kafka, Redis, SQL, Linux, AI Agent workflows.
+Python, C++, PyTorch, XGBoost, TSFresh, Pandas/NumPy, time-series features, factor screening, Rank IC/ICIR, cost-aware backtesting, Level-2 order-book data, market microstructure, IBKR, Kafka, Redis, SQL, Linux.
 \end{document}
