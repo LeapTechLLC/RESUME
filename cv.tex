@@ -5,7 +5,6 @@
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage[hidelinks]{hyperref}
-\usepackage{tabularx}
 \usepackage{microtype}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
@@ -18,7 +17,7 @@
 \begin{center}
 {\LARGE\textbf{Junyi Yang}}\\[2pt]
 {\normalsize Quantitative Researcher $\mid$ China Equities and Futures $\mid$ Market Microstructure and Applied ML}\\[3pt]
-\href{mailto:jerryy959@outlook.com}{jerryy959@outlook.com}\quad $|$ \quad +86 138 8340 9060\quad $|$ \quad \href{https://github.com/Jerryy959}{GitHub: Jerryy959}
+\href{mailto:jerryy959@outlook.com}{jerryy959@outlook.com}\quad $|$ \quad +86 138 8340 9060
 \end{center}
 \vspace{-3pt}
 Quantitative research experience across A-share market data, futures, and systematic signal evaluation. Hands-on work spans time-series factor screening, order-book and execution research, and exploratory ML modelling. Research and prototype results are distinguished from strategies with completed long-horizon validation.
@@ -30,17 +29,21 @@ Ph.D. candidate in Computer Science and Technology; master-to-Ph.D. track since 
 B.S. in Information and Computational Science; minor in Computer Science. GPA: 3.7/4.0; rank: 2/110.
 
 \section{Quantitative Research Experience}
-\entry{Lingjun Investment $|$ Quantitative R\&D Engineer, Beijing}{Feb--Jun 2024}
+\entry{Lingjun Investment $|$ Quantitative Intern, Beijing}{Feb--Jul 2024}
 \begin{itemize}
 \item Extracted 100+ time-series features from market and financial data with TSFresh; screened candidate factors using correlation and information coefficient (IC).
 \item Studied A-share limit-up order queues, modelling queue depth and order priority from tick-by-tick orders and trades to inform execution logic.
 \item Worked with C++ ingestion of FPGA-sourced Level-2 data and Kafka/Redis distribution, supporting real-time research and data replay.
 \end{itemize}
-\entry{KaFang Tech $|$ Quantitative Intern, Shanghai}{Jan--Apr 2026}
+\entry{KaFang Tech $|$ Quantitative Intern, Shanghai}{Nov 2025--Mar 2026}
 \begin{itemize}
 \item Explored high-frequency futures strategies and execution infrastructure; investigated CNN-based gold-futures forecasting and Bayesian-prior-based validation.
 \item Designed TurboMem, a lock-free DPDK memory-pool research project focused on huge pages and NUMA locality; published an arXiv preprint.
 \end{itemize}
+
+\section{Research Experience}
+\entry{Zhongguancun Laboratory $|$ Research Assistant, Contract, Beijing}{Sep 2024--Jul 2026}
+Participated in system-security research and development for a security-hardened operating system based on RISC-V.
 
 \section{Selected Independent Research}
 \entry{A-share minute-volume spectral factor replication}{Independent project}
@@ -58,14 +61,18 @@ Built Python factor plug-ins, train/out-of-sample IC/ICIR diagnostics, cost-awar
 \entry{Polaris $|$ US-equity research and backtesting platform}{2025--2026}
 Built an IBKR-connected research tool for factor analysis, backtests and portfolio review; explored signals from research reports and news with AI support and studied TWAP/VWAP trade-offs.
 
-\section{Additional Engineering and Publications}
-\entry{Microsoft Azure AI Platform}{2024}
-Built a VS Code Agent using Azure Copilot APIs for .NET-to-Python SDK test-code translation, combining prompting, code context and structured output. Previously contributed React/TypeScript components to Microsoft PromptFlow (2023).
+\section{Additional Engineering and Entrepreneurial Experience}
+\entry{Microsoft Azure AI Platform $|$ SWE Intern, Shanghai}{Jul--Nov 2024}
+Built a VS Code Agent using Azure Copilot APIs for .NET-to-Python SDK test-code translation, combining prompting, code context and structured output. Previously contributed React/TypeScript components to Microsoft PromptFlow (Sep--Dec 2023).
+\entry{LeapTech, LLC $|$ Founder and CEO}{May 2025--Present}
+Founded and lead an early-stage technology venture; kept concise here to prioritize role-relevant quantitative research.
+
+\section{Selected Publications}
 \begin{itemize}
 \item J. Yang, ``TurboMem: High-Performance Lock-Free Memory Pool with Transparent Huge Page Auto-Merging for DPDK,'' arXiv preprint, 2026. \href{https://arxiv.org/abs/2603.18690}{arXiv:2603.18690}.
 \item K. Liu, Y. Zheng, J. Yang et al., ``Chinese Traffic Police Gesture Recognition Based on Graph Convolutional Network in Natural Scene,'' \textit{Applied Sciences}, 11(24), 11951, 2021. \href{https://doi.org/10.3390/app112411951}{DOI}.
 \end{itemize}
 
 \section{Technical Skills}
-Python, C++, PyTorch, XGBoost, TSFresh, Pandas/NumPy, time-series features, factor screening, Rank IC/ICIR, cost-aware backtesting, Level-2 order-book data, market microstructure, IBKR, Kafka, Redis, SQL, Linux.
+Python, C++, PyTorch, XGBoost, TSFresh, Pandas/NumPy, time-series features, factor screening, Rank IC/ICIR, cost-aware backtesting, Level-2 order-book data, market microstructure, IBKR, Kafka, Redis, SQL, Linux, RISC-V system security.
 \end{document}
